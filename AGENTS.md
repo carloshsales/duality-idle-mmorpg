@@ -16,3 +16,19 @@
 - Testes: `npm test`. Devolva só as falhas.
 - Após 3 tentativas falhas: pare e descreva o bloqueio em docs/handoff.md.
 - Ao terminar: atualize docs/handoff.md (máx 10 linhas), marque a task como Done, commit.
+
+## Comandos
+- Pode rodar: npm test, npm run lint, npm run typecheck, npm run build,
+  git status --short, git diff --stat.
+- Nunca rodar: git commit/push/reset/checkout/clean/stash, npm run dev
+  ou qualquer processo que não termina.
+- Perguntar antes: instalar ou remover dependências.
+- Saída enxuta: use reporter compacto nos testes e limite logs
+  (ex.: `npm test 2>&1 | tail -n 40`). Nunca cole logs inteiros.
+- Não repita um comando que acabou de passar. Não rode a suíte inteira
+  se só um arquivo mudou (rode o teste do arquivo).
+
+## Ao terminar uma task
+- Atualize docs/handoff.md (máx. 10 linhas) e marque a task como Done.
+- NÃO faça commit. Escreva no handoff uma linha com a mensagem de commit sugerida.
+- Avise o que preciso conferir manualmente (ex.: abrir `npm run dev`).
