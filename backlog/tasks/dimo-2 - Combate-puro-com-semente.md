@@ -1,10 +1,10 @@
 ---
 id: DIMO-2
 title: Combate puro com semente
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-12-08T01:18:03Z'
-updated_date: '2026-12-08T01:23:05Z'
+updated_date: '2026-12-08T01:34:27Z'
 labels: []
 dependencies:
   - DIMO-1
@@ -23,5 +23,5 @@ Fora de escopo: UI, dados em JSON, XP, drops.
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 mesma semente gera exatamente a mesma lista de eventos; dano nunca negativo; toda luta termina; nenhum import de I/O em src/sim.
+- [x] #1 mesma semente gera exatamente a mesma lista de eventos; dano nunca negativo; toda luta termina; nenhum import de I/O em src/sim.
 <!-- AC:END -->

@@ -1,10 +1,10 @@
 ---
 id: DIMO-3
 title: Dados em JSON com schema
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-12-08T01:18:19Z'
-updated_date: '2026-12-08T01:23:05Z'
+updated_date: '2026-12-08T11:55:47Z'
 labels: []
 dependencies:
   - DIMO-2
@@ -23,5 +23,5 @@ Fora de escopo: XP, drops, UI.
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 dado inválido falha com mensagem clara; teste mostrando que mudar o HP de um mob no JSON altera o resultado da luta.
+- [x] #1 dado inválido falha com mensagem clara; teste mostrando que mudar o HP de um mob no JSON altera o resultado da luta.
 <!-- AC:END -->

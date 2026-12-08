@@ -1,0 +1,35 @@
+[
+  {
+    "id": "slime",
+    "name": "Slime",
+    "hp": 30,
+    "atk": 4,
+    "def": 0,
+    "attackSeconds": 1.5,
+    "xp": 10,
+    "spawnWeight": 60,
+    "drops": ["slime_gel"]
+  },
+  {
+    "id": "goblin",
+    "name": "Goblin",
+    "hp": 60,
+    "atk": 8,
+    "def": 1,
+    "attackSeconds": 1.2,
+    "xp": 25,
+    "spawnWeight": 30,
+    "drops": ["goblin_ear"]
+  },
+  {
+    "id": "orc",
+    "name": "Orc",
+    "hp": 140,
+    "atk": 14,
+    "def": 3,
+    "attackSeconds": 1.5,
+    "xp": 70,
+    "spawnWeight": 10,
+    "drops": ["orc_tusk"]
+  }
+]

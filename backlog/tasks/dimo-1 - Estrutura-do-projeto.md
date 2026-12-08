@@ -1,9 +1,10 @@
 ---
 id: DIMO-1
 title: Estrutura do projeto
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-12-08T01:17:57Z'
+updated_date: '2026-12-08T01:28:43Z'
 labels: []
 dependencies: []
 ordinal: 1000
@@ -19,5 +20,5 @@ Fora de escopo: qualquer lógica de jogo.
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 npm test passa com um teste simples; npm run dev abre uma página; typecheck e lint sem erros.
+- [x] #1 npm test passa com um teste simples; npm run dev abre uma página; typecheck e lint sem erros.
 <!-- AC:END -->
