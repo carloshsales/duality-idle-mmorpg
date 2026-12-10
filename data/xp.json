@@ -1,0 +1,15 @@
+{
+  "maxLevel": 10,
+  "levels": [
+    { "level": 1, "xpToNext": 30 },
+    { "level": 2, "xpToNext": 85 },
+    { "level": 3, "xpToNext": 156 },
+    { "level": 4, "xpToNext": 240 },
+    { "level": 5, "xpToNext": 335 },
+    { "level": 6, "xpToNext": 441 },
+    { "level": 7, "xpToNext": 556 },
+    { "level": 8, "xpToNext": 679 },
+    { "level": 9, "xpToNext": 810 },
+    { "level": 10, "xpToNext": 0 }
+  ]
+}

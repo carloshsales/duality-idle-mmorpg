@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "slime_gel",
+      "name": "Gelo de Slime",
+      "rarity": "comum",
+      "chance": 0.3
+    },
+    {
+      "id": "goblin_ear",
+      "name": "Orelha de Goblin",
+      "rarity": "incomum",
+      "chance": 0.08
+    },
+    {
+      "id": "orc_tusk",
+      "name": "Presa de Orc",
+      "rarity": "raro",
+      "chance": 0.01
+    }
+  ]
+}
