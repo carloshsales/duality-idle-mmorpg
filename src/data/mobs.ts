@@ -2,7 +2,8 @@ import { z } from 'zod';
 
 import mobsFile from '../../data/mobs.json';
 import { secondsToTicks } from '../sim/time';
-import type { MobConfig } from '../sim/types';
+import type { DropItem, MobConfig } from '../sim/types';
+import { loadDrops } from './drops';
 
 /** Onde fica o arquivo padrão de mobs (usado nas mensagens de erro). */
 export const MOBS_SOURCE = 'data/mobs.json';
@@ -90,7 +91,7 @@ export function loadMobs(): MobsDocument {
 }
 
 /** Converte um mob validado para a configuração usada pela simulação. */
-export function toMobConfig(mob: MobData): MobConfig {
+export function toMobConfig(mob: MobData, items: readonly DropItem[] = []): MobConfig {
   return {
     id: mob.id,
     maxHp: mob.hp,
@@ -101,14 +102,18 @@ export function toMobConfig(mob: MobData): MobConfig {
     critChance: 0,
     critMultiplier: 1,
     weight: mob.spawnWeight,
+    xp: mob.xp,
+    drops: mob.drops
+      .map((itemId) => items.find((item) => item.id === itemId))
+      .filter((item): item is DropItem => item !== undefined),
   };
 }
 
 /** Carrega o arquivo e devolve os mobs prontos para `createSimulation`. */
 export function loadMobConfigs(): MobConfig[] {
-  return loadMobs().map(toMobConfig);
+  const items = loadDrops().items;
+  return loadMobs().map((mob) => toMobConfig(mob, items));
 }
-
 function formatPath(path: readonly PropertyKey[]): string {
   if (path.length === 0) {
     return '(raiz)';

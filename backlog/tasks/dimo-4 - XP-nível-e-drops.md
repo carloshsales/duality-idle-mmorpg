@@ -1,10 +1,10 @@
 ---
 id: DIMO-4
 title: XP, nível e drops
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-12-08T01:18:25Z'
-updated_date: '2026-12-08T01:23:05Z'
+updated_date: '2026-12-10T02:21:32Z'
 labels: []
 dependencies:
   - DIMO-3

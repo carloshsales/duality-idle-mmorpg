@@ -1,9 +1,12 @@
 import { rollDamage } from './damage';
+import { addItems, createInventory, rollDrops, type Inventory } from './drops';
+import { applyXp, createProgressionState, rollMobXp, type ProgressionState } from './progression';
 import { mulberry32, type Rng } from './rng';
 import type {
   CombatConfig,
   CombatantConfig,
   CombatantState,
+  DropItem,
   EntityKind,
   HeroState,
   MobConfig,
@@ -46,6 +49,8 @@ class CombatSimulation implements Simulation {
   private fightStartTick = 0;
   private nextMobTick: number | null = null;
   private heroReviveTick: number | null = null;
+  private progression: ProgressionState = createProgressionState();
+  private inventory: Inventory = createInventory();
 
   constructor(config: CombatConfig) {
     validateConfig(config);
@@ -61,6 +66,8 @@ class CombatSimulation implements Simulation {
       tick: this.tick,
       hero: { ...this.hero },
       mob: this.mob === null ? null : { ...this.mob },
+      progression: { ...this.progression },
+      inventory: new Map(this.inventory),
     };
   }
 
@@ -102,9 +109,11 @@ class CombatSimulation implements Simulation {
       }
 
       if (this.mob.hp <= 0) {
-        events.push({ type: 'mobDeath', tick, mobId: this.mob.mobId });
+        const deadMob = this.mob;
+        events.push({ type: 'mobDeath', tick, mobId: deadMob.mobId });
         this.mob = null;
         this.nextMobTick = tick + this.config.mobRespawnTicks;
+        this.grantRewards(deadMob, tick, events);
       }
 
       if (this.hero.hp <= 0) {
@@ -146,6 +155,32 @@ class CombatSimulation implements Simulation {
       amount: roll.amount,
       crit: roll.crit,
     });
+  }
+
+  private grantRewards(deadMob: MobState, tick: number, events: SimEvent[]): void {
+    const drops = rollDrops(this.dropsOf(deadMob.mobId), this.rng);
+    for (const itemId of drops) {
+      events.push({ type: 'drop', tick, itemId });
+    }
+    if (drops.length > 0) {
+      this.inventory = addItems(this.inventory, drops);
+    }
+
+    const xpGained = rollMobXp(this.xpOf(deadMob.mobId), this.rng, this.config.xpVariation);
+    const result = applyXp(this.config.xpCurve, this.progression, xpGained);
+    this.progression = result.state;
+
+    for (const newLevel of result.levelsGained) {
+      events.push({ type: 'levelUp', tick, newLevel });
+    }
+  }
+
+  private dropsOf(mobId: string): readonly DropItem[] {
+    return this.config.mobs.find((mob) => mob.id === mobId)?.drops ?? [];
+  }
+
+  private xpOf(mobId: string): number {
+    return this.config.mobs.find((mob) => mob.id === mobId)?.xp ?? 0;
   }
 
   private reviveHero(tick: number): void {
@@ -229,6 +264,17 @@ function validateConfig(config: CombatConfig): void {
       Number.isFinite(mob.weight) && mob.weight > 0,
       `O mob "${mob.id}" precisa de peso positivo.`,
     );
+    assert(
+      Number.isFinite(mob.xp) && mob.xp >= 0,
+      `O mob "${mob.id}" precisa de xp >= 0.`,
+    );
+    for (const drop of mob.drops) {
+      assert(drop.id.length > 0, `Todo drop do mob "${mob.id}" precisa de um id.`);
+      assert(
+        Number.isFinite(drop.chance) && drop.chance >= 0 && drop.chance <= 1,
+        `O drop "${drop.id}" precisa de chance em [0, 1].`,
+      );
+    }
     validateCombatant(mob, `mob "${mob.id}"`);
   }
 
@@ -251,6 +297,14 @@ function validateConfig(config: CombatConfig): void {
   assert(
     Number.isInteger(config.maxTicksPerFight) && config.maxTicksPerFight > 0,
     'maxTicksPerFight deve ser um inteiro > 0.',
+  );
+  assert(
+    Number.isFinite(config.xpVariation) && config.xpVariation >= 0 && config.xpVariation <= 1,
+    'xpVariation deve estar em [0, 1].',
+  );
+  assert(
+    config.xpCurve.maxLevel >= 1 && config.xpCurve.levels.length === config.xpCurve.maxLevel,
+    'A curva de XP precisa ter uma entrada por nível, até maxLevel.',
   );
 }
 

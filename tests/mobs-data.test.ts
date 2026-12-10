@@ -10,6 +10,7 @@ import {
   toMobConfig,
 } from '../src/data';
 import {
+  defaultXpCurve,
   secondsToTicks,
   simulate,
   type CombatConfig,
@@ -36,13 +37,15 @@ function combatConfig(mobs: readonly MobConfig[], seed = 12345): CombatConfig {
     variationMin: 0.9,
     variationMax: 1.1,
     maxTicksPerFight: 10_000,
+    xpCurve: defaultXpCurve(),
+    xpVariation: 0,
   };
 }
 
 function slimeConfigs(raw: unknown): MobConfig[] {
   return parseMobs(raw)
     .filter((mob) => mob.id === 'slime')
-    .map(toMobConfig);
+    .map((mob) => toMobConfig(mob));
 }
 
 describe('dados dos mobs', () => {
@@ -73,6 +76,10 @@ describe('dados dos mobs', () => {
         critChance: 0,
         critMultiplier: 1,
         weight: 60,
+        xp: 10,
+        drops: [
+          { id: 'slime_gel', name: 'Gelo de Slime', rarity: 'comum', chance: 0.3 },
+        ],
       },
       {
         id: 'goblin',
@@ -83,6 +90,10 @@ describe('dados dos mobs', () => {
         critChance: 0,
         critMultiplier: 1,
         weight: 30,
+        xp: 25,
+        drops: [
+          { id: 'goblin_ear', name: 'Orelha de Goblin', rarity: 'incomum', chance: 0.08 },
+        ],
       },
       {
         id: 'orc',
@@ -93,6 +104,8 @@ describe('dados dos mobs', () => {
         critChance: 0,
         critMultiplier: 1,
         weight: 10,
+        xp: 70,
+        drops: [{ id: 'orc_tusk', name: 'Presa de Orc', rarity: 'raro', chance: 0.01 }],
       },
     ]);
   });

@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import {
   CombatSafetyError,
   createSimulation,
+  defaultXpCurve,
   mulberry32,
   rollDamage,
   secondsToTicks,
@@ -29,6 +30,8 @@ const SLIME: MobConfig = {
   critChance: 0,
   critMultiplier: 1.5,
   weight: 1,
+  xp: 10,
+  drops: [],
 };
 
 const CONFIG: CombatConfig = {
@@ -40,6 +43,8 @@ const CONFIG: CombatConfig = {
   variationMin: 0.9,
   variationMax: 1.1,
   maxTicksPerFight: 10_000,
+  xpCurve: defaultXpCurve(),
+  xpVariation: 0,
 };
 
 function damagesOf(events: readonly SimEvent[]) {
@@ -144,9 +149,12 @@ describe('combate', () => {
         continue;
       }
 
-      const next = events[index + 1];
-      if (next !== undefined) {
-        expect(next.tick).toBeGreaterThanOrEqual(death.tick + CONFIG.mobRespawnTicks);
+      // O próximo ataque (do mob seguinte) só pode acontecer após o respawn.
+      const nextAttack = events
+        .slice(index + 1)
+        .find((event) => event.type === 'attack' && event.source === 'hero');
+      if (nextAttack !== undefined) {
+        expect(nextAttack.tick).toBeGreaterThanOrEqual(death.tick + CONFIG.mobRespawnTicks);
       }
     }
   });
@@ -202,11 +210,22 @@ describe('combate', () => {
     expect(() => simulate(config, 50)).toThrow(CombatSafetyError);
   });
 
-  it('não emite drop nem levelUp (fora do escopo desta task)', () => {
-    const events = simulate(CONFIG, 600);
+  it('emite drop e levelUp quando a mob dá XP e itens', () => {
+    const events = simulate(
+      {
+        ...CONFIG,
+        mobs: [
+          {
+            ...SLIME,
+            xp: 30,
+            drops: [{ id: 'slime_gel', name: 'Gelo', rarity: 'comum', chance: 1 }],
+          },
+        ],
+      },
+      600,
+    );
 
-    expect(
-      events.some((event) => event.type === 'drop' || event.type === 'levelUp'),
-    ).toBe(false);
+    expect(events.some((event) => event.type === 'drop')).toBe(true);
+    expect(events.some((event) => event.type === 'levelUp')).toBe(true);
   });
 });

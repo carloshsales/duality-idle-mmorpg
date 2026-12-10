@@ -1,5 +1,21 @@
+import type { Inventory } from './drops';
+import type { ProgressionState, XpCurve } from './progression';
+
 /** Quem participa de um combate. */
-export type EntityKind = 'hero' | 'mob';
+export type EntityKind = 'hero' | 'mob';/** Definição de um item droppável (usada por `MobConfig`). */
+export interface DropItem {
+  /** Id único do item. */
+  readonly id: string;
+  /** Nome exibido do item. */
+  readonly name: string;
+  /** Grau do item. */
+  readonly rarity: ItemRarity;
+  /** Chance de drop por morte do mob dono, em [0, 1]. */
+  readonly chance: number;
+}
+
+/** Grau de um item. */
+export type ItemRarity = 'comum' | 'incomum' | 'raro';
 
 /** Configuração imutável de um combatente (herói ou mob). */
 export interface CombatantConfig {
@@ -18,6 +34,10 @@ export interface CombatantConfig {
 export interface MobConfig extends CombatantConfig {
   readonly id: string;
   readonly weight: number;
+  /** XP base concedido ao herói quando o mob morre. */
+  readonly xp: number;
+  /** Itens que este mob pode dropar. */
+  readonly drops: readonly DropItem[];
 }
 
 /** Entrada completa de uma simulação de combate. */
@@ -35,6 +55,10 @@ export interface CombatConfig {
   readonly variationMax: number;
   /** Limite de segurança de ticks por luta. */
   readonly maxTicksPerFight: number;
+  /** Curva de XP usada para a progressão do herói. */
+  readonly xpCurve: XpCurve;
+  /** Variação aplicada ao XP base de cada mob, em [0, 1]. */
+  readonly xpVariation: number;
 }
 
 export interface AttackEvent {
@@ -106,4 +130,8 @@ export interface SimState {
   readonly tick: number;
   readonly hero: HeroState;
   readonly mob: MobState | null;
+  /** Progressão do herói (nível e XP). */
+  readonly progression: ProgressionState;
+  /** Inventário acumulado no heroic: `itemId` -> quantidade. */
+  readonly inventory: Inventory;
 }
