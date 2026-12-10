@@ -12,6 +12,7 @@ import {
   parseDrops,
   parseXp,
   toDropItems,
+  toXpCurve,
   XP_SOURCE,
   xpSchema,
 } from '../src/data';
@@ -19,10 +20,10 @@ import {
   addItem,
   addItems,
   applyXp,
+  buildXpCurve,
   createInventory,
   createProgressionState,
   createSimulation,
-  defaultXpCurve,
   itemCount,
   rollDrops,
   rollMobXp,
@@ -47,6 +48,7 @@ const HERO: CombatantConfig = {
 function mob(overrides: Partial<MobConfig> = {}): MobConfig {
   return {
     id: 'slime',
+    level: 1,
     maxHp: 30,
     atk: 4,
     def: 0,
@@ -64,28 +66,32 @@ function combatConfig(mobs: readonly MobConfig[], overrides: Partial<CombatConfi
   return {
     seed: 4242,
     hero: HERO,
+    heroGrowth: { hpPerLevel: 12, atkPerLevel: 2 },
     mobs,
     mobRespawnTicks: 10,
     heroReviveTicks: 30,
     variationMin: 0.9,
     variationMax: 1.1,
     maxTicksPerFight: 10_000,
-    xpCurve: defaultXpCurve(),
+    xpCurve: toXpCurve(loadXp()),
     xpVariation: 0,
     ...overrides,
   } satisfies CombatConfig;
 }
 
 describe('curva de XP (data/xp.json)', () => {
-  it('carrega os níveis 1 a 10 com xpParaProximo = round(30 * nivel^1.5)', () => {
+  it('carrega a fórmula e monta xpParaProximo = round(base * nivel^exponent)', () => {
     const document = loadXp();
 
     expect(document.maxLevel).toBe(10);
-    expect(document.levels.map((entry) => entry.level)).toEqual([
+    expect(document.curve).toEqual({ base: 30, exponent: 1.5 });
+
+    const curve = toXpCurve(document);
+    expect(curve.levels.map((entry) => entry.level)).toEqual([
       1, 2, 3, 4, 5, 6, 7, 8, 9, 10,
     ]);
 
-    for (const entry of document.levels) {
+    for (const entry of curve.levels) {
       const expected = entry.level === 10 ? 0 : Math.round(30 * entry.level ** 1.5);
       expect(entry.xpToNext).toBe(expected);
     }
@@ -93,49 +99,41 @@ describe('curva de XP (data/xp.json)', () => {
 
   it('falha com arquivo, campo e motivo quando o dado é inválido', () => {
     const raw = structuredClone(xpJson);
-    raw.levels[0]!.xpToNext = -1;
+    raw.curve.base = -1;
 
     expect(() => parseXp(raw, XP_SOURCE)).toThrowError(DataValidationError);
     expect(() => parseXp(raw, XP_SOURCE)).toThrowError(
-      /data\/xp\.json: levels\[0\]\.xpToNext: deve ser >= 0/,
+      /data\/xp\.json: curve\.base: deve ser >= 0/,
     );
   });
 
-  it('rejeita níveis duplicados, fora de ordem e campos extras', () => {
-    const duplicated = structuredClone(xpJson);
-    duplicated.levels[1]!.level = 1;
-    expect(() => parseXp(duplicated)).toThrowError(/nível duplicado: 1/);
+  it('rejeita curva inválida e campos extras', () => {
+    const badMaxLevel = structuredClone(xpJson);
+    badMaxLevel.maxLevel = 0;
+    expect(() => parseXp(badMaxLevel)).toThrowError(/maxLevel: deve ser > 0/);
 
-    const gapped = structuredClone(xpJson);
-    gapped.levels[2]!.level = 5;
-    expect(() => parseXp(gapped)).toThrowError(/esperava o nível 3, veio/);
+    const badExponent = structuredClone(xpJson);
+    badExponent.curve.exponent = -2;
+    expect(() => parseXp(badExponent)).toThrowError(/curve\.exponent: deve ser >= 0/);
 
     const extra = structuredClone(xpJson) as Record<string, unknown>;
     extra.bonus = 10;
     expect(() => parseXp(extra)).toThrowError(/data\/xp\.json/);
   });
 
-  it('exige xpToNext igual a 0 no nível máximo', () => {
-    const raw = structuredClone(xpJson);
-    raw.levels[9]!.xpToNext = 100;
+  it('mudar a fórmula no documento muda a curva', () => {
+    const document = loadXp();
+    const faster = toXpCurve({ ...document, curve: { ...document.curve, base: 15 } });
 
-    expect(() => parseXp(raw)).toThrowError(
-      /nível máximo precisa ter xpToNext igual a 0/,
-    );
-  });
-
-  it('a curva padrão bate com o JSON do projeto', () => {
-    const curve = defaultXpCurve();
-
-    expect(curve.maxLevel).toBe(loadXp().maxLevel);
-    expect(curve.levels.map((entry) => entry.xpToNext)).toEqual(
-      loadXp().levels.map((entry) => entry.xpToNext),
+    expect(faster.levels[0]?.xpToNext).toBe(15);
+    expect(faster.levels[0]?.xpToNext).toBeLessThan(
+      toXpCurve(document).levels[0]?.xpToNext ?? 0,
     );
   });
 });
 
 describe('progressão de nível', () => {
-  const curve = defaultXpCurve();
+  const curve = toXpCurve(loadXp());
 
   it('sobe de nível quando o XP acumulado alcanza o necessário', () => {
     const result = applyXp(curve, createProgressionState(), 30);
@@ -216,6 +214,35 @@ describe('progressão de nível', () => {
     expect(a).toBe(100);
     expect(rollMobXp(100, () => 0, 0.1)).toBe(90);
     expect(rollMobXp(100, () => 1, 0.1)).toBe(110);
+  });
+
+  it('rollMobXp recusa base ou variação inválidas', () => {
+    expect(() => rollMobXp(-1, () => 0.5, 0.1)).toThrowError(/baseXp deve ser >= 0/);
+    expect(() => rollMobXp(100, () => 0.5, 2)).toThrowError(
+      /variation deve estar em \[0, 1\]/,
+    );
+  });
+});
+
+describe('buildXpCurve', () => {
+  it('gera uma entrada por nível e zera o nível máximo', () => {
+    const curve = buildXpCurve({ base: 30, exponent: 1.5 }, 4);
+
+    expect(curve.maxLevel).toBe(4);
+    expect(curve.levels.map((entry) => entry.level)).toEqual([1, 2, 3, 4]);
+    expect(curve.levels.map((entry) => entry.xpToNext)).toEqual([30, 85, 156, 0]);
+  });
+
+  it('recusa parâmetros inválidos', () => {
+    expect(() => buildXpCurve({ base: 30, exponent: 1.5 }, 0)).toThrowError(
+      /maxLevel deve ser um inteiro >= 1/,
+    );
+    expect(() => buildXpCurve({ base: -1, exponent: 1.5 }, 10)).toThrowError(
+      /base da curva de XP deve ser >= 0/,
+    );
+    expect(() => buildXpCurve({ base: 30, exponent: -1 }, 10)).toThrowError(
+      /expoente da curva de XP deve ser >= 0/,
+    );
   });
 });
 
@@ -299,7 +326,7 @@ describe('drops (data/drops.json)', () => {
 
     const dropped = rollDrops([never, always], seeded(3));
 
-    expect(dropped).toEqual(['always']);
+    expect(dropped).toEqual([{ id: 'always', rarity: 'raro' }]);
   });
 
   it('toDropItems converte o documento para o formato da simulação', () => {
@@ -333,7 +360,7 @@ describe('inventário', () => {
 describe('progressão e drops dentro da simulação', () => {
   it('emite levelUp quando o XP acumulado cruza o limite do nível', () => {
     const events = simulate(
-      combatConfig([mob({ xp: 30 })], { xpCurve: defaultXpCurve() }),
+      combatConfig([mob({ xp: 30 })], { xpCurve: toXpCurve(loadXp()) }),
       300,
     );
 

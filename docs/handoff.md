@@ -1,13 +1,12 @@
-# Handoff — DIMO-4 (XP, nível e drops)
+﻿# Handoff – DIMO-12 (balance por nível do herói)
 
-- `data/xp.json`: níveis 1..10 com `xpToNext` = round(30 * nível^1.5) (30, 85, 156, 240, 335, 441, 556, 679, 810, 0).
-- `data/drops.json`: `slime_gel` (comum 30%), `goblin_ear` (incomum 8%), `orc_tusk` (raro 1%).
-- `src/sim/progression.ts`: `applyXp` (sobe vários níveis de uma vez), `rollMobXp`, `defaultXpCurve`, `xpToNextLevel`.
-- `src/sim/drops.ts`: `rollDrops` (1 valor de RNG por item, ordem fixa), inventário `Map<itemId, quantidade>`.
-- `src/sim/combat.ts`: no `mobDeath` emite `drop` (um por item) e `levelUp` (um por nível ganho); estado expõe `progression` e `inventory`.
-- `src/data/xp.ts` e `src/data/drops.ts`: schemas zod; `src/data/mobs.ts` resolve `drops` por id contra `data/drops.json`.
-- `MobConfig` ganhou `xp` e `drops`; `CombatConfig` ganhou `xpCurve` e `xpVariation`.
-- Testes novos em `tests/progression.test.ts` e `tests/progression-balance.test.ts` (XP→nível, semente→drops, ordem de eventos, dados reais).
-- `npm test` (53), `npm run typecheck`, `npm run lint` e `npm run build` passam.
-- Manual: rodar `npm run dev` e ver nível/XP subindo; alterar `chance` em `data/drops.json` muda o inventário.
-- Commit sugerido: `feat: XP, nível e drops com curva e tabela em JSON (DIMO-4)`
+- `npm run balance` agora imprime mob × nível do herói (1, 3, 5, 7, 10): win% e tempo médio (17 linhas).
+- `data/combat.json` ganhou `heroGrowth` ({ hpPerLevel: 12, atkPerLevel: 2 }), os valores de `specs/01-combate.md`.
+- `src/sim/progression.ts`: função pura `heroStatsAtLevel(base, growth, level)` aplica o crescimento; `CombatConfig.heroGrowth` novo.
+- `scripts/balance/` novo: `table.ts` (rodadas), `format.ts` (saída); `scripts/balance.ts` só orquestra.
+- Usa a mesma simulação do jogo (`createSimulation` de src/sim) e a mesma config (`createCombatConfig`).
+- `tests/balance-levels.test.ts` (8 testes): saída ≤ 25 linhas, cobertura dos níveis, mesma semente = mesma tabela, semente diferente = tabela diferente.
+- Validação: `tsc --noEmit` ok, `eslint .` ok, `prettier --check` ok nos arquivos novos, `vitest run` 110 ok (15 arquivos), `vite build` ok.
+- Resultado: orc é 0% no nível 1 e 98% no nível 3; slime/goblin 100% em todos os níveis.
+- Manual: rodar `npm run balance` e conferir a tabela; o herói ainda não ganha HP/ATK no jogo (crescimento só usado pelo balance).
+- Commit sugerido: `feat: balance table by hero level (DIMO-12)`

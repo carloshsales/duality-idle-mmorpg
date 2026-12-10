@@ -2,7 +2,8 @@ import type { Inventory } from './drops';
 import type { ProgressionState, XpCurve } from './progression';
 
 /** Quem participa de um combate. */
-export type EntityKind = 'hero' | 'mob';/** Definição de um item droppável (usada por `MobConfig`). */
+export type EntityKind =
+  'hero' | 'mob'; /** Definição de um item droppável (usada por `MobConfig`). */
 export interface DropItem {
   /** Id único do item. */
   readonly id: string;
@@ -30,9 +31,23 @@ export interface CombatantConfig {
   readonly critMultiplier: number;
 }
 
+/**
+ * Crescimento dos atributos do herói a cada nível.
+ *
+ * Os valores vêm de `data/combat.json`; a simulação só aplica a fórmula.
+ */
+export interface HeroGrowth {
+  /** HP ganho por nível acima do nível 1. */
+  readonly hpPerLevel: number;
+  /** ATK ganho por nível acima do nível 1. */
+  readonly atkPerLevel: number;
+}
+
 /** Definição de um mob, incluindo o peso do sorteio de nascimento. */
 export interface MobConfig extends CombatantConfig {
   readonly id: string;
+  /** Nível do mob, exibido ao jogador junto do nome. */
+  readonly level: number;
   readonly weight: number;
   /** XP base concedido ao herói quando o mob morre. */
   readonly xp: number;
@@ -44,6 +59,8 @@ export interface MobConfig extends CombatantConfig {
 export interface CombatConfig {
   readonly seed: number;
   readonly hero: CombatantConfig;
+  /** Crescimento dos atributos do herói a cada nível. */
+  readonly heroGrowth: HeroGrowth;
   readonly mobs: readonly MobConfig[];
   /** Ticks entre a morte de um mob e o nascimento do próximo. */
   readonly mobRespawnTicks: number;
@@ -66,6 +83,13 @@ export interface AttackEvent {
   readonly tick: number;
   readonly source: EntityKind;
   readonly target: EntityKind;
+  /**
+   * Intervalo de ataque do atacante, em ticks lógicos.
+   *
+   * O cliente usa este valor para deixar a animação do golpe proporcional ao
+   * ritmo de cada combatente, sem precisar saber nada de combate.
+   */
+  readonly intervalTicks: number;
 }
 
 export interface DamageEvent {
@@ -74,12 +98,18 @@ export interface DamageEvent {
   readonly target: EntityKind;
   readonly amount: number;
   readonly crit: boolean;
+  /** Quem aplicou o dano. */
+  readonly source: EntityKind;
 }
 
 export interface MobDeathEvent {
   readonly type: 'mobDeath';
   readonly tick: number;
   readonly mobId: string;
+  /** XP concedido ao herói por esta morte. */
+  readonly xp: number;
+  /** Nível da mob derrotada. */
+  readonly mobLevel: number;
 }
 
 export interface HeroDeathEvent {
@@ -91,6 +121,8 @@ export interface DropEvent {
   readonly type: 'drop';
   readonly tick: number;
   readonly itemId: string;
+  /** Grau do item, para o cliente colorir o popup. */
+  readonly rarity: ItemRarity;
 }
 
 export interface LevelUpEvent {
@@ -123,6 +155,8 @@ export interface HeroState extends CombatantState {
 export interface MobState extends CombatantState {
   readonly kind: 'mob';
   readonly mobId: string;
+  /** Nível do mob, exibido ao jogador junto do nome. */
+  readonly level: number;
 }
 
 /** Estado observável da simulação após um ou mais ticks. */

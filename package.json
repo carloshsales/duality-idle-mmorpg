@@ -11,7 +11,9 @@
     "test:watch": "vitest",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "balance": "node scripts/run-balance.js",
+    "golden": "node scripts/capture-golden.js"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

@@ -1,4 +1,5 @@
 import type { Rng } from './rng';
+import type { CombatantConfig, HeroGrowth } from './types';
 
 /** Curva de XP por nível. */
 export interface XpCurveEntry {
@@ -29,13 +30,36 @@ export interface ProgressionResult {
   readonly levelsGained: readonly number[];
 }
 
-/** Curva de XP padrão: `xpParaProximo(nivel) = round(30 * nivel^1.5)`. */
-export function defaultXpCurve(maxLevel = 10): XpCurve {
+/** Parâmetros da fórmula da curva de XP. */
+export interface XpCurveFormula {
+  /** Multiplicador base: `xpParaProximo(nivel) = round(base * nivel^exponent)`. */
+  readonly base: number;
+  /** Expoente aplicado ao nível. */
+  readonly exponent: number;
+}
+
+/**
+ * Monta a curva de XP a partir da fórmula e do nível máximo.
+ *
+ * O nível máximo não tem XP para o próximo (valor `0`).
+ */
+export function buildXpCurve(formula: XpCurveFormula, maxLevel: number): XpCurve {
+  if (!Number.isInteger(maxLevel) || maxLevel < 1) {
+    throw new Error('maxLevel deve ser um inteiro >= 1.');
+  }
+  if (!Number.isFinite(formula.base) || formula.base < 0) {
+    throw new Error('base da curva de XP deve ser >= 0 e finita.');
+  }
+  if (!Number.isFinite(formula.exponent) || formula.exponent < 0) {
+    throw new Error('expoente da curva de XP deve ser >= 0 e finito.');
+  }
+
   const levels: XpCurveEntry[] = [];
   for (let level = 1; level <= maxLevel; level += 1) {
     levels.push({
       level,
-      xpToNext: level === maxLevel ? 0 : Math.round(30 * level ** 1.5),
+      xpToNext:
+        level === maxLevel ? 0 : Math.round(formula.base * level ** formula.exponent),
     });
   }
   return { maxLevel, levels };
@@ -96,13 +120,39 @@ export function applyXp(
  * Sorteia o XP de uma mob derrotada.
  *
  * O valor vem da própria mob, com uma variação pequena e determinística:
- * consome exatamente um valor do RNG.
+ * consome exatamente um valor do RNG. A variação vem de `data/combat.json`.
  */
-export function rollMobXp(baseXp: number, rng: Rng, variation = 0.1): number {
+export function rollMobXp(baseXp: number, rng: Rng, variation: number): number {
   if (!Number.isFinite(baseXp) || baseXp < 0) {
     throw new Error('baseXp deve ser >= 0 e finito.');
+  }
+  if (!Number.isFinite(variation) || variation < 0 || variation > 1) {
+    throw new Error('variation deve estar em [0, 1].');
   }
 
   const factor = 1 - variation + rng() * variation * 2;
   return Math.max(0, Math.round(baseXp * factor));
+}
+
+/**
+ * Aplica o crescimento por nível aos atributos do herói.
+ *
+ * O nível 1 usa os atributos base; cada nível acima soma `hpPerLevel` de HP
+ * e `atkPerLevel` de ATK. É pura e não consome RNG.
+ */
+export function heroStatsAtLevel(
+  base: CombatantConfig,
+  growth: HeroGrowth,
+  level: number,
+): CombatantConfig {
+  if (!Number.isInteger(level) || level < 1) {
+    throw new Error('level deve ser um inteiro >= 1.');
+  }
+
+  const steps = level - 1;
+  return {
+    ...base,
+    maxHp: base.maxHp + growth.hpPerLevel * steps,
+    atk: base.atk + growth.atkPerLevel * steps,
+  };
 }

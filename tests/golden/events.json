@@ -1,0 +1,8271 @@
+{
+  "cases": {
+    "fixed_seed_12345_600ticks": [
+      {
+        "type": "attack",
+        "tick": 10,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 10,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 10,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 10,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 20,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 20,
+        "target": "mob",
+        "amount": 14,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 20,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 20,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 30,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 30,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 30,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 49,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 49,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 49,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 49,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 59,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 59,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 59,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 59,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 69,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 69,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 69,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 69,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 79,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 79,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 79,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 98,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 98,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 98,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 98,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 108,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 108,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 108,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 108,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 118,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 118,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 118,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 118,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 128,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 128,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 128,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "levelUp",
+        "tick": 128,
+        "newLevel": 2
+      },
+      {
+        "type": "attack",
+        "tick": 147,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 147,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 147,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 147,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 157,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 157,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 157,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 157,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 167,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 167,
+        "target": "mob",
+        "amount": 14,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 167,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 186,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 186,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 186,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 186,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 196,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 196,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 196,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 196,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 206,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 206,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 206,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 206,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 216,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 216,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 216,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 235,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 235,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 235,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 235,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 245,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 245,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 245,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 245,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 255,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 255,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 255,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 255,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 265,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 265,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 265,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 284,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 284,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 284,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 284,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 294,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 294,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 294,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 294,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 304,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 304,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 304,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 304,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 314,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 314,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 314,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 333,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 333,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 333,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 333,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "heroDeath",
+        "tick": 333
+      },
+      {
+        "type": "attack",
+        "tick": 372,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 372,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 372,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 372,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 382,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 382,
+        "target": "mob",
+        "amount": 12,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 382,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 382,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 392,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 392,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 392,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 411,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 411,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 411,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 411,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 421,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 421,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 421,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 421,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 431,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 431,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 431,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 431,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 441,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 441,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 441,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 460,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 460,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 460,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 460,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 470,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 470,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 470,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 470,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 480,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 480,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 480,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 480,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 490,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 490,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 490,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 509,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 509,
+        "target": "mob",
+        "amount": 14,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 509,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 509,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 519,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 519,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 519,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 519,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 529,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 529,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 529,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 548,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 548,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 548,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 548,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 558,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 558,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 558,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 558,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 568,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 568,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 568,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 568,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 578,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 578,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 578,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "levelUp",
+        "tick": 578,
+        "newLevel": 3
+      },
+      {
+        "type": "attack",
+        "tick": 597,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 597,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 597,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 597,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      }
+    ],
+    "fixed_seed_1_600ticks": [
+      {
+        "type": "attack",
+        "tick": 10,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 10,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 10,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 10,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 20,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 20,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 20,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 20,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 30,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 30,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 30,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 30,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 40,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 40,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 40,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 59,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 59,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 59,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 59,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 69,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 69,
+        "target": "mob",
+        "amount": 12,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 69,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 69,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 79,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 79,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 79,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 98,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 98,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 98,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 98,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 108,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 108,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 108,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 108,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 118,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 118,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 118,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 118,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 128,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 128,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 128,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "levelUp",
+        "tick": 128,
+        "newLevel": 2
+      },
+      {
+        "type": "attack",
+        "tick": 147,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 147,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 147,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 147,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 157,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 157,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 157,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 157,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 167,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 167,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 167,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 167,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 177,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 177,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 177,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 196,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 196,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 196,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 196,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 206,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 206,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 206,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 206,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 216,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 216,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 216,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 216,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 226,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 226,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 226,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 245,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 245,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 245,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 245,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 255,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 255,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 255,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 255,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 265,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 265,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 265,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 265,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 275,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 275,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 275,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 294,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 294,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 294,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 294,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 304,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 304,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 304,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 304,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 314,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 314,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 314,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 314,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "heroDeath",
+        "tick": 314
+      },
+      {
+        "type": "attack",
+        "tick": 353,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 353,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 353,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 353,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 363,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 363,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 363,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 363,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 373,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 373,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 373,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 373,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 383,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 383,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 383,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 402,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 402,
+        "target": "mob",
+        "amount": 12,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 402,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 402,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 412,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 412,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 412,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 412,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 422,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 422,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 422,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 441,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 441,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 441,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 441,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 451,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 451,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 451,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 451,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 461,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 461,
+        "target": "mob",
+        "amount": 14,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 461,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 480,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 480,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 480,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 480,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 490,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 490,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 490,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 490,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 500,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 500,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 500,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 500,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 510,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 510,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 510,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 529,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 529,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 529,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 529,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 539,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 539,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 539,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 539,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 549,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 549,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 549,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 549,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 559,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 559,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 559,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 578,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 578,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 578,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 578,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 588,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 588,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 588,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 588,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 598,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 598,
+        "target": "mob",
+        "amount": 15,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 598,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "levelUp",
+        "tick": 598,
+        "newLevel": 3
+      }
+    ],
+    "fixed_seed_2_1200ticks": [
+      {
+        "type": "attack",
+        "tick": 10,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 10,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 10,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 10,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 20,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 20,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 20,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 20,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 30,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 30,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 30,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 30,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 40,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 40,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 40,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 59,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 59,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 59,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 59,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 69,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 69,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 69,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 69,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 79,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 79,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 79,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 79,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 89,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 89,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 89,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 108,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 108,
+        "target": "mob",
+        "amount": 14,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 108,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 108,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 118,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 118,
+        "target": "mob",
+        "amount": 15,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 118,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 118,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 128,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 128,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 128,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "levelUp",
+        "tick": 128,
+        "newLevel": 2
+      },
+      {
+        "type": "attack",
+        "tick": 147,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 147,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 147,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 147,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 157,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 157,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 157,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 157,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 167,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 167,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 167,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 167,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 177,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 177,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 177,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 196,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 196,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 196,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 196,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 206,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 206,
+        "target": "mob",
+        "amount": 14,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 206,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 206,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 216,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 216,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 216,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 235,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 235,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 235,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 235,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 245,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 245,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 245,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 245,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 255,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 255,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 255,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 255,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 265,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 265,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 265,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 284,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 284,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 284,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 284,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 294,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 294,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 294,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 294,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 304,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 304,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 304,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 304,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 314,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 314,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 314,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 333,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 333,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 333,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 333,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "heroDeath",
+        "tick": 333
+      },
+      {
+        "type": "attack",
+        "tick": 372,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 372,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 372,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 372,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 382,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 382,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 382,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 382,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 392,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 392,
+        "target": "mob",
+        "amount": 14,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 392,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 411,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 411,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 411,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 411,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 421,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 421,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 421,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 421,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 431,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 431,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 431,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 431,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 441,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 441,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 441,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 460,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 460,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 460,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 460,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 470,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 470,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 470,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 470,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 480,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 480,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 480,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 480,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 490,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 490,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 490,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 509,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 509,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 509,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 509,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 519,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 519,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 519,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 519,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 529,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 529,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 529,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 529,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 539,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 539,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 539,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 558,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 558,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 558,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 558,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 568,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 568,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 568,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 568,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 578,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 578,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 578,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 578,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 588,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 588,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 588,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "levelUp",
+        "tick": 588,
+        "newLevel": 3
+      },
+      {
+        "type": "attack",
+        "tick": 607,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 607,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 607,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 607,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 617,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 617,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 617,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 617,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 627,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 627,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 627,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 627,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 637,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 637,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 637,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 656,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 656,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 656,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 656,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 666,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 666,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 666,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 666,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 676,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 676,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 676,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 676,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "heroDeath",
+        "tick": 676
+      },
+      {
+        "type": "attack",
+        "tick": 715,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 715,
+        "target": "mob",
+        "amount": 14,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 715,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 715,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 725,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 725,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 725,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 725,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 735,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 735,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 735,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 754,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 754,
+        "target": "mob",
+        "amount": 14,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 754,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 754,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 764,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 764,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 764,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 764,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 774,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 774,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 774,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 793,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 793,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 793,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 793,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 803,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 803,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 803,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 803,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 813,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 813,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 813,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 813,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 823,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 823,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 823,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 842,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 842,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 842,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 842,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 852,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 852,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 852,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 852,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 862,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 862,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 862,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 862,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 872,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 872,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 872,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 891,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 891,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 891,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 891,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 901,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 901,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 901,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 901,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 911,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 911,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 911,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 911,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 921,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 921,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 921,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 940,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 940,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 940,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 940,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 950,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 950,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 950,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 950,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 960,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 960,
+        "target": "mob",
+        "amount": 12,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 960,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 979,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 979,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 979,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 979,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 989,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 989,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 989,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 989,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 999,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 999,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 999,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 999,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1009,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1009,
+        "target": "mob",
+        "amount": 14,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 1009,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 1028,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1028,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1028,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1028,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1038,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1038,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1038,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1038,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "heroDeath",
+        "tick": 1038
+      },
+      {
+        "type": "attack",
+        "tick": 1077,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1077,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1077,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1077,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1087,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1087,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1087,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1087,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1097,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1097,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1097,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1097,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1107,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1107,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 1107,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 1126,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1126,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1126,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1126,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1136,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1136,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1136,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1136,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1146,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1146,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1146,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1146,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1156,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1156,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 1156,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 1175,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1175,
+        "target": "mob",
+        "amount": 14,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1175,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1175,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1185,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1185,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1185,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1185,
+        "target": "hero",
+        "amount": 5,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1195,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1195,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 1195,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      }
+    ],
+    "real_config_1500ticks": [
+      {
+        "type": "attack",
+        "tick": 10,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 10,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 15,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 15,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 20,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 20,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 30,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 30,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 30,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 9
+      },
+      {
+        "type": "attack",
+        "tick": 49,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 49,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 54,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 54,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 59,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 59,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 69,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 69,
+        "target": "mob",
+        "amount": 11,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 69,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "drop",
+        "tick": 69,
+        "itemId": "slime_gel",
+        "rarity": "comum"
+      },
+      {
+        "type": "attack",
+        "tick": 88,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 88,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 93,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 93,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 98,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 98,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 108,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 108,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 108,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 108,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 118,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 118,
+        "target": "mob",
+        "amount": 14,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 118,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 137,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 137,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 139,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 139,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 147,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 147,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 151,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 151,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 157,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 157,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 163,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 163,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 167,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 167,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 175,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 175,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 177,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 177,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 187,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 187,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 187,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 187,
+        "target": "hero",
+        "amount": 9,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 197,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 197,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 197,
+        "mobId": "goblin",
+        "mobLevel": 3,
+        "xp": 27
+      },
+      {
+        "type": "levelUp",
+        "tick": 197,
+        "newLevel": 2
+      },
+      {
+        "type": "attack",
+        "tick": 216,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 216,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 221,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 221,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 226,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 226,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 236,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 236,
+        "target": "mob",
+        "amount": 17,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 236,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 255,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 255,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 260,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 260,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 265,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 265,
+        "target": "mob",
+        "amount": 15,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 275,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 275,
+        "target": "mob",
+        "amount": 15,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 275,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "drop",
+        "tick": 275,
+        "itemId": "slime_gel",
+        "rarity": "comum"
+      },
+      {
+        "type": "attack",
+        "tick": 294,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 294,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 296,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 296,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 304,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 304,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 308,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 308,
+        "target": "hero",
+        "amount": 9,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 314,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 314,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 320,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 320,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 324,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 324,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 332,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 332,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 334,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 334,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 344,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 344,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 344,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 344,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "heroDeath",
+        "tick": 344
+      },
+      {
+        "type": "attack",
+        "tick": 383,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 383,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 385,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 385,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 393,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 393,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 397,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 397,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 403,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 403,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 409,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 409,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 413,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 413,
+        "target": "mob",
+        "amount": 15,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 421,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 421,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 423,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 423,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 433,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 433,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 433,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 433,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 443,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 443,
+        "target": "mob",
+        "amount": 14,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 443,
+        "mobId": "goblin",
+        "mobLevel": 3,
+        "xp": 24
+      },
+      {
+        "type": "attack",
+        "tick": 462,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 462,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 467,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 467,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 472,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 472,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 482,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 482,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 482,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "drop",
+        "tick": 482,
+        "itemId": "slime_gel",
+        "rarity": "comum"
+      },
+      {
+        "type": "attack",
+        "tick": 501,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 501,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 506,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 506,
+        "target": "hero",
+        "amount": 14,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 511,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 511,
+        "target": "mob",
+        "amount": 7,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 521,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 521,
+        "target": "mob",
+        "amount": 6,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 521,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 521,
+        "target": "hero",
+        "amount": 13,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 531,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 531,
+        "target": "mob",
+        "amount": 11,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 536,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 536,
+        "target": "hero",
+        "amount": 13,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 541,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 541,
+        "target": "mob",
+        "amount": 7,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 551,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 551,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 551,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 551,
+        "target": "hero",
+        "amount": 14,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 561,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 561,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 566,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 566,
+        "target": "hero",
+        "amount": 13,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "heroDeath",
+        "tick": 566
+      },
+      {
+        "type": "attack",
+        "tick": 605,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 605,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 610,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 610,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 615,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 615,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 625,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 625,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 625,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "drop",
+        "tick": 625,
+        "itemId": "slime_gel",
+        "rarity": "comum"
+      },
+      {
+        "type": "levelUp",
+        "tick": 625,
+        "newLevel": 3
+      },
+      {
+        "type": "attack",
+        "tick": 644,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 644,
+        "target": "mob",
+        "amount": 14,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 649,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 649,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 654,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 654,
+        "target": "mob",
+        "amount": 11,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 664,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 664,
+        "target": "mob",
+        "amount": 15,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 664,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 683,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 683,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 688,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 688,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 693,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 693,
+        "target": "mob",
+        "amount": 11,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 703,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 703,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 703,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 9
+      },
+      {
+        "type": "attack",
+        "tick": 722,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 722,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 724,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 724,
+        "target": "hero",
+        "amount": 9,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 732,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 732,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 736,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 736,
+        "target": "hero",
+        "amount": 9,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 742,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 742,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 748,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 748,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 752,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 752,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 760,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 760,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 762,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 762,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 772,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 772,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 772,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 772,
+        "target": "hero",
+        "amount": 7,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 782,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 782,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 782,
+        "mobId": "goblin",
+        "mobLevel": 3,
+        "xp": 26
+      },
+      {
+        "type": "drop",
+        "tick": 782,
+        "itemId": "goblin_ear",
+        "rarity": "incomum"
+      },
+      {
+        "type": "attack",
+        "tick": 801,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 801,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 806,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 806,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 811,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 811,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 821,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 821,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 821,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 840,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 840,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 845,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 845,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 850,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 850,
+        "target": "mob",
+        "amount": 11,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 860,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 860,
+        "target": "mob",
+        "amount": 14,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 860,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 9
+      },
+      {
+        "type": "drop",
+        "tick": 860,
+        "itemId": "slime_gel",
+        "rarity": "comum"
+      },
+      {
+        "type": "attack",
+        "tick": 879,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 879,
+        "target": "mob",
+        "amount": 15,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 884,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 884,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 889,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 889,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 899,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 899,
+        "target": "mob",
+        "amount": 14,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 899,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      },
+      {
+        "type": "attack",
+        "tick": 918,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 918,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 923,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 923,
+        "target": "hero",
+        "amount": 14,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 928,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 928,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 938,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 938,
+        "target": "mob",
+        "amount": 7,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 938,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 938,
+        "target": "hero",
+        "amount": 13,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 948,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 948,
+        "target": "mob",
+        "amount": 7,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 953,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 953,
+        "target": "hero",
+        "amount": 14,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "heroDeath",
+        "tick": 953
+      },
+      {
+        "type": "attack",
+        "tick": 992,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 992,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 994,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 994,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1002,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1002,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1006,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1006,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1012,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1012,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1018,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1018,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1022,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1022,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1030,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1030,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1032,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1032,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1042,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1042,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1042,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1042,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1052,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1052,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 1052,
+        "mobId": "goblin",
+        "mobLevel": 3,
+        "xp": 27
+      },
+      {
+        "type": "attack",
+        "tick": 1071,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1071,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1076,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 1076,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1081,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1081,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1091,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1091,
+        "target": "mob",
+        "amount": 11,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 1091,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 11
+      },
+      {
+        "type": "attack",
+        "tick": 1110,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1110,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1115,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 1115,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1120,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1120,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1130,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1130,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1130,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 1130,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1140,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1140,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 1140,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 9
+      },
+      {
+        "type": "attack",
+        "tick": 1159,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1159,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1164,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 1164,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1169,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1169,
+        "target": "mob",
+        "amount": 11,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1179,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1179,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 1179,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 9
+      },
+      {
+        "type": "attack",
+        "tick": 1198,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1198,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1200,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1200,
+        "target": "hero",
+        "amount": 9,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1208,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1208,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1212,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1212,
+        "target": "hero",
+        "amount": 7,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1218,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1218,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1224,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1224,
+        "target": "hero",
+        "amount": 9,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1228,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1228,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1236,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1236,
+        "target": "hero",
+        "amount": 7,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1238,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1238,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1248,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1248,
+        "target": "mob",
+        "amount": 12,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1248,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1248,
+        "target": "hero",
+        "amount": 9,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1258,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1258,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 1258,
+        "mobId": "goblin",
+        "mobLevel": 3,
+        "xp": 24
+      },
+      {
+        "type": "levelUp",
+        "tick": 1258,
+        "newLevel": 4
+      },
+      {
+        "type": "attack",
+        "tick": 1277,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1277,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1282,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 1282,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "heroDeath",
+        "tick": 1282
+      },
+      {
+        "type": "attack",
+        "tick": 1321,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1321,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1323,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1323,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1331,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1331,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1335,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1335,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1341,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1341,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1347,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1347,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1351,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1351,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1359,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1359,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1361,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1361,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1371,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1371,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1371,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1371,
+        "target": "hero",
+        "amount": 9,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1381,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1381,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 1381,
+        "mobId": "goblin",
+        "mobLevel": 3,
+        "xp": 27
+      },
+      {
+        "type": "attack",
+        "tick": 1400,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1400,
+        "target": "mob",
+        "amount": 12,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1402,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1402,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1410,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1410,
+        "target": "mob",
+        "amount": 14,
+        "crit": true,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1414,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1414,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1420,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1420,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1426,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1426,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1430,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1430,
+        "target": "mob",
+        "amount": 8,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1438,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 12
+      },
+      {
+        "type": "damage",
+        "tick": 1438,
+        "target": "hero",
+        "amount": 8,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1440,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1440,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1450,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1450,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 1450,
+        "mobId": "goblin",
+        "mobLevel": 3,
+        "xp": 23
+      },
+      {
+        "type": "attack",
+        "tick": 1469,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1469,
+        "target": "mob",
+        "amount": 11,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1474,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 1474,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1479,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1479,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1489,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1489,
+        "target": "mob",
+        "amount": 9,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "attack",
+        "tick": 1489,
+        "source": "mob",
+        "target": "hero",
+        "intervalTicks": 15
+      },
+      {
+        "type": "damage",
+        "tick": 1489,
+        "target": "hero",
+        "amount": 4,
+        "crit": false,
+        "source": "mob"
+      },
+      {
+        "type": "attack",
+        "tick": 1499,
+        "source": "hero",
+        "target": "mob",
+        "intervalTicks": 10
+      },
+      {
+        "type": "damage",
+        "tick": 1499,
+        "target": "mob",
+        "amount": 10,
+        "crit": false,
+        "source": "hero"
+      },
+      {
+        "type": "mobDeath",
+        "tick": 1499,
+        "mobId": "slime",
+        "mobLevel": 1,
+        "xp": 10
+      }
+    ]
+  },
+  "state": {
+    "hero": {
+      "kind": "hero",
+      "maxHp": 100,
+      "atk": 10,
+      "def": 0,
+      "attackIntervalTicks": 10,
+      "critChance": 0.1,
+      "critMultiplier": 1.5,
+      "hp": 75,
+      "ticksUntilAttack": 3
+    },
+    "mob": {
+      "kind": "mob",
+      "mobId": "slime",
+      "level": 1,
+      "maxHp": 30,
+      "atk": 5,
+      "def": 1,
+      "attackIntervalTicks": 10,
+      "critChance": 0,
+      "critMultiplier": 1.5,
+      "hp": 21,
+      "ticksUntilAttack": 3
+    },
+    "progression": {
+      "level": 3,
+      "xp": 150,
+      "xpInLevel": 35
+    },
+    "inventory": {}
+  },
+  "xpCurve": {
+    "maxLevel": 10,
+    "levels": [
+      {
+        "level": 1,
+        "xpToNext": 30
+      },
+      {
+        "level": 2,
+        "xpToNext": 85
+      },
+      {
+        "level": 3,
+        "xpToNext": 156
+      },
+      {
+        "level": 4,
+        "xpToNext": 240
+      },
+      {
+        "level": 5,
+        "xpToNext": 335
+      },
+      {
+        "level": 6,
+        "xpToNext": 441
+      },
+      {
+        "level": 7,
+        "xpToNext": 556
+      },
+      {
+        "level": 8,
+        "xpToNext": 679
+      },
+      {
+        "level": 9,
+        "xpToNext": 810
+      },
+      {
+        "level": 10,
+        "xpToNext": 0
+      }
+    ]
+  }
+}

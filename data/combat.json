@@ -1,0 +1,21 @@
+{
+  "defaultSeed": 20261209,
+  "hero": {
+    "maxHp": 100,
+    "atk": 10,
+    "def": 0,
+    "attackSeconds": 1,
+    "critChance": 0.1,
+    "critMultiplier": 1.5
+  },
+  "heroGrowth": {
+    "hpPerLevel": 12,
+    "atkPerLevel": 2
+  },
+  "mobRespawnSeconds": 1,
+  "heroReviveSeconds": 3,
+  "variationMin": 0.9,
+  "variationMax": 1.1,
+  "maxSecondsPerFight": 1000,
+  "xpVariation": 0.1
+}

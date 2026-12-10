@@ -32,3 +32,12 @@
 - Atualize docs/handoff.md (máx. 10 linhas) e marque a task como Done.
 - NÃO faça commit. Escreva no handoff uma linha com a mensagem de commit sugerida.
 - Avise o que preciso conferir manualmente (ex.: abrir `npm run dev`).
+
+- Sem jogo offline: o personagem só joga com o navegador aberto e conectado.
+  O servidor simula apenas jogadores conectados.
+- Automático online desativa após N mortes seguidas (N em data/).
+- Sim no servidor; cliente só exibe e reconecta. Nada de lógica por frame/setInterval.
+- Inatividade: desconectar após X minutos sem interação; limitar sessões simultâneas por conta.
+- Passe: não dá tempo offline. Opções em estudo: slots, perfis de automação, filtros
+  de coleta, bônus pequenos de XP/drop (sem poder bruto no PvP).
+- Launcher (Tauri/Electron/Steam/Android): adiado. Código do cliente neutro ao invólucro.

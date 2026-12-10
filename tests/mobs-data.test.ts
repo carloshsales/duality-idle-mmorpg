@@ -5,12 +5,13 @@ import {
   DataValidationError,
   loadMobConfigs,
   loadMobs,
+  loadXp,
   MOBS_SOURCE,
   parseMobs,
   toMobConfig,
+  toXpCurve,
 } from '../src/data';
 import {
-  defaultXpCurve,
   secondsToTicks,
   simulate,
   type CombatConfig,
@@ -31,13 +32,14 @@ function combatConfig(mobs: readonly MobConfig[], seed = 12345): CombatConfig {
   return {
     seed,
     hero: HERO,
+    heroGrowth: { hpPerLevel: 12, atkPerLevel: 2 },
     mobs,
     mobRespawnTicks: 10,
     heroReviveTicks: 30,
     variationMin: 0.9,
     variationMax: 1.1,
     maxTicksPerFight: 10_000,
-    xpCurve: defaultXpCurve(),
+    xpCurve: toXpCurve(loadXp()),
     xpVariation: 0,
   };
 }
@@ -56,6 +58,7 @@ describe('dados dos mobs', () => {
     expect(mobs.map((mob) => mob.id)).toEqual(['slime', 'goblin', 'orc']);
     expect(mobs[0]).toMatchObject({
       name: 'Slime',
+      level: 1,
       hp: 30,
       atk: 4,
       def: 0,
@@ -63,12 +66,13 @@ describe('dados dos mobs', () => {
       xp: 10,
       spawnWeight: 60,
     });
-    expect(mobs[1]).toMatchObject({ name: 'Goblin', hp: 60, spawnWeight: 30 });
-    expect(mobs[2]).toMatchObject({ name: 'Orc', hp: 140, spawnWeight: 10 });
+    expect(mobs[1]).toMatchObject({ name: 'Goblin', level: 3, hp: 60, spawnWeight: 30 });
+    expect(mobs[2]).toMatchObject({ name: 'Orc', level: 5, hp: 140, spawnWeight: 10 });
 
     expect(configs).toEqual([
       {
         id: 'slime',
+        level: 1,
         maxHp: 30,
         atk: 4,
         def: 0,
@@ -77,12 +81,11 @@ describe('dados dos mobs', () => {
         critMultiplier: 1,
         weight: 60,
         xp: 10,
-        drops: [
-          { id: 'slime_gel', name: 'Gelo de Slime', rarity: 'comum', chance: 0.3 },
-        ],
+        drops: [{ id: 'slime_gel', name: 'Gelo de Slime', rarity: 'comum', chance: 0.3 }],
       },
       {
         id: 'goblin',
+        level: 3,
         maxHp: 60,
         atk: 8,
         def: 1,
@@ -97,6 +100,7 @@ describe('dados dos mobs', () => {
       },
       {
         id: 'orc',
+        level: 5,
         maxHp: 140,
         atk: 14,
         def: 3,

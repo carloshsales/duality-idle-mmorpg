@@ -15,18 +15,24 @@ export interface DropItem {
 /** Inventário simples: mapa `itemId` -> quantidade. */
 export type Inventory = ReadonlyMap<string, number>;
 
+/** Item sorteado num drop, com o grau que o cliente usa para colorir. */
+export interface DroppedItem {
+  readonly id: string;
+  readonly rarity: ItemRarity;
+}
+
 /**
  * Sorteia os drops de uma mob.
  *
  * Consome o RNG uma vez por item elegível, sempre na ordem em que os items
  * foram declarados. A mesma semente gera exatamente os mesmos drops.
  */
-export function rollDrops(items: readonly DropItem[], rng: Rng): string[] {
-  const dropped: string[] = [];
+export function rollDrops(items: readonly DropItem[], rng: Rng): DroppedItem[] {
+  const dropped: DroppedItem[] = [];
 
   for (const item of items) {
     if (rng() < item.chance) {
-      dropped.push(item.id);
+      dropped.push({ id: item.id, rarity: item.rarity });
     }
   }
 

@@ -8,21 +8,32 @@ export {
   itemCount,
   rollDrops,
   type DropItem,
+  type DroppedItem,
   type Inventory,
   type ItemRarity,
 } from './drops';
 export {
   applyXp,
+  buildXpCurve,
   createProgressionState,
-  defaultXpCurve,
+  heroStatsAtLevel,
   rollMobXp,
   xpToNextLevel,
   type ProgressionResult,
   type ProgressionState,
   type XpCurve,
   type XpCurveEntry,
+  type XpCurveFormula,
 } from './progression';
 export { CombatSafetyError, createSimulation, simulate, type Simulation } from './combat';
+export { createHero, createMob, pickMob } from './entities';
+export {
+  assert,
+  CombatConfigError,
+  validateCombatConfig,
+  validateCombatant,
+  validateHeroGrowth,
+} from './validation';
 export type {
   AttackEvent,
   CombatConfig,
@@ -32,6 +43,7 @@ export type {
   DropEvent,
   EntityKind,
   HeroDeathEvent,
+  HeroGrowth,
   HeroState,
   LevelUpEvent,
   MobConfig,

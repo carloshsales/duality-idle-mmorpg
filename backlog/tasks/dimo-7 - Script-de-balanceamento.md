@@ -1,9 +1,10 @@
 ---
 id: DIMO-7
 title: Script de balanceamento
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-12-08T01:18:32Z'
+updated_date: '2026-12-10T03:00:41Z'
 labels: []
 dependencies:
   - DIMO-4

@@ -1,5 +1,5 @@
+export { DataValidationError, formatPath, type ValidationIssue } from './errors';
 export {
-  DataValidationError,
   loadMobConfigs,
   loadMobs,
   MOBS_SOURCE,
@@ -18,4 +18,17 @@ export {
   type DropsDocument,
   type DropItemData,
 } from './drops';
-export { loadXp, parseXp, XP_SOURCE, xpSchema, type XpDocument, type XpEntry } from './xp';
+export { loadXp, parseXp, toXpCurve, XP_SOURCE, xpSchema, type XpDocument } from './xp';
+export {
+  COMBAT_SOURCE,
+  combatSchema,
+  createCombatConfig,
+  loadCombat,
+  parseCombat,
+  toHeroConfig,
+  toHeroGrowth,
+  type CombatConfigOverrides,
+  type CombatDocument,
+  type HeroData,
+  type HeroGrowthData,
+} from './combat';

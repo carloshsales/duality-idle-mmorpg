@@ -1,7 +1,7 @@
 import { z } from 'zod';
 
 import dropsFile from '../../data/drops.json';
-import { DataValidationError } from './mobs';
+import { DataValidationError } from './errors';
 
 /** Onde fica o arquivo padrão de drops (usado nas mensagens de erro). */
 export const DROPS_SOURCE = 'data/drops.json';

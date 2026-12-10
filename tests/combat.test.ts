@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest';
 
 import {
   CombatSafetyError,
+  buildXpCurve,
   createSimulation,
-  defaultXpCurve,
   mulberry32,
   rollDamage,
   secondsToTicks,
@@ -23,6 +23,7 @@ const HERO: CombatantConfig = {
 
 const SLIME: MobConfig = {
   id: 'slime',
+  level: 1,
   maxHp: 30,
   atk: 5,
   def: 1,
@@ -37,13 +38,14 @@ const SLIME: MobConfig = {
 const CONFIG: CombatConfig = {
   seed: 12345,
   hero: HERO,
+  heroGrowth: { hpPerLevel: 12, atkPerLevel: 2 },
   mobs: [SLIME],
   mobRespawnTicks: 10,
   heroReviveTicks: 30,
   variationMin: 0.9,
   variationMax: 1.1,
   maxTicksPerFight: 10_000,
-  xpCurve: defaultXpCurve(),
+  xpCurve: buildXpCurve({ base: 30, exponent: 1.5 }, 10),
   xpVariation: 0,
 };
 
@@ -154,7 +156,9 @@ describe('combate', () => {
         .slice(index + 1)
         .find((event) => event.type === 'attack' && event.source === 'hero');
       if (nextAttack !== undefined) {
-        expect(nextAttack.tick).toBeGreaterThanOrEqual(death.tick + CONFIG.mobRespawnTicks);
+        expect(nextAttack.tick).toBeGreaterThanOrEqual(
+          death.tick + CONFIG.mobRespawnTicks,
+        );
       }
     }
   });

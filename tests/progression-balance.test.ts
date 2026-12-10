@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
-import { loadMobConfigs, loadXp } from '../src/data';
-import { createSimulation, defaultXpCurve, secondsToTicks } from '../src/sim';
+import { loadMobConfigs, loadXp, toXpCurve } from '../src/data';
+import { createSimulation, secondsToTicks } from '../src/sim';
 import type { CombatConfig } from '../src/sim';
 
 const HERO = {
@@ -17,25 +17,34 @@ function realConfig(overrides: Partial<CombatConfig> = {}): CombatConfig {
   return {
     seed: 99,
     hero: HERO,
+    heroGrowth: { hpPerLevel: 12, atkPerLevel: 2 },
     mobs: loadMobConfigs(),
     mobRespawnTicks: 10,
     heroReviveTicks: 30,
     variationMin: 0.9,
     variationMax: 1.1,
     maxTicksPerFight: 10_000,
-    xpCurve: defaultXpCurve(),
+    xpCurve: toXpCurve(loadXp()),
     xpVariation: 0,
     ...overrides,
   };
 }
 
 describe('progressão com os dados reais do projeto', () => {
-  it('a curva de XP do JSON é a mesma que a curva padrão', () => {
+  it('a curva de XP sai da fórmula do JSON', () => {
     const document = loadXp();
+    const curve = toXpCurve(document);
 
-    expect(document.levels.map((entry) => entry.xpToNext)).toEqual(
-      defaultXpCurve(document.maxLevel).levels.map((entry) => entry.xpToNext),
-    );
+    expect(curve.maxLevel).toBe(document.maxLevel);
+    expect(curve.levels).toHaveLength(document.maxLevel);
+
+    for (const entry of curve.levels) {
+      const expected =
+        entry.level === document.maxLevel
+          ? 0
+          : Math.round(document.curve.base * entry.level ** document.curve.exponent);
+      expect(entry.xpToNext).toBe(expected);
+    }
   });
 
   it('os mobs reais emitem levelUp e drops', () => {
