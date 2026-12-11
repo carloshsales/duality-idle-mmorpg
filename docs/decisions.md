@@ -39,3 +39,30 @@
 - Codex: por personagem ou por conta?
 - Penalidade de PvP: teto, imunidade, proteção de iniciantes.
 - Launcher (Tauri/Electron/Steam/Android): adiado.
+
+
+## Marco 3: mundo e combate espacial (decisões)
+- Lógica em tiles com visual interpolado e diagonais. Padrões de skill são conjuntos de tiles.
+- Local (single-player) com arquitetura pronta para servidor: o cliente só envia
+  comandos (mover, atacar, skill); um módulo "servidor local" roda a sim.
+- Skills: automático por prioridade configurável + hotkeys opcionais para ultimate e
+  buffs (comandos com tick, determinísticos).
+- Vista top-down 3/4 estilo Tibia. Sprites com direções (4 no início). Ordem de
+  desenho por posição vertical.
+- Densidade de mobs é dado do mapa (grupos de spawn por tipo de área: campo, dungeon, boss).
+- Loot vai direto ao inventário (sem item no chão, sem coleta). Filtro de auto-venda
+  por grau descarta ou vende itens baixos. Padrão conservador (só comum).
+- Mapas têm propriedade pvp (true/false). Lógica de PvP fica para depois do Marco 3.
+- Dungeons PvE: instância privada por grupo. Dungeons PvP: compartilhadas, separadas.
+- O mundo é um objeto instanciável (id, sem estado global) para suportar várias instâncias.
+- Inventário tem capacidade; itens têm sellValue; existe uma moeda básica.
+- Em aberto: comportamento do automático com inventário cheio (itens que passam do filtro).
+- Mobs em campo: comuns passivos até serem atacados; elites e bosses agressivos
+  (percepção em raio, perseguição, leash).
+- Controle: clique/toque no chão move, no mob ataca. WASD opcional no desktop.
+- Arte provisória (formas com indicador de direção) até definir quem produz sprites.
+  Sprites finais: 4 direções.
+  - Desempenho é requisito do Marco 3, com orçamento por frame e cenários de teste
+  (specs/22-performance.md). Renderer decidido por teste de carga (P3).
+- A sim roda em Web Worker via adaptador de comandos e eventos; golden tests no Node.
+- Qualidade adaptativa (Alto, Médio, Baixo, Auto) como recurso do jogador.
