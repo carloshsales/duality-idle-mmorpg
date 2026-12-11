@@ -1,9 +1,10 @@
 ---
 id: DIMO-19
 title: '[M2A] Persistência local'
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-12-11T03:27:23Z'
+updated_date: '2026-12-11T11:54:32Z'
 labels: []
 dependencies:
   - DIMO-18

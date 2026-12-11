@@ -1,7 +1,8 @@
-﻿- DIMO-18: criado `src/sim/tree.ts` (puro): `allocate`, `deallocate`, `respec`, `availablePoints`, `isAllocated`, `treeModifiers`, `TREE_ROOT_ID`; exportado em `src/sim/index.ts`.
-- Estado `TreeState.allocated` guarda só nós pagos (raiz `origem` é implícita, custo zero). Ações devolvem `{ ok, state }` ou `{ ok: false, error }` (`root`, `already-allocated`, `not-allocated`, `unknown-node`, `not-adjacent`, `no-points`, `disconnects`).
-- Regras: 1 ponto por nó; aloca só adjacente a alocado/raiz; remove só se os restantes continuam ligados à raiz; respec zera; pontos = `(nível - 1) - alocados`; mods com fonte `tree:<id>` na ordem do grafo.
-- Testes: `tests/tree.test.ts` (27) cobrem cada regra e bordas (sem pontos, raiz, já alocado, não adjacente, remoção que desconecta, caminho alternativo, respec, imutabilidade).
-- Suite do arquivo OK; `npm run typecheck` e `npx eslint` nos arquivos novos OK.
-- Sem UI/persistência/combate alterado; não rodei `npm run dev`. Conferir manualmente: nada visual nesta task.
-- Commit sugerido: `feat(sim): implement skill tree allocation and respec`
+﻿## Handoff
+- DIMO-19: adicionado `src/client/save.ts` (storage isolado, zod, versão) com load/save seguros; save inválido/versão antiga é descartado e removido.
+- `src/sim` ganhou suporte a estado inicial (progressão/inventário) via config + validação (`types/validation/combat`), sem I/O.
+- `src/client/app.ts` restaura save no mount (inclui nós alocados -> modifiers), mostra aviso no status quando descartado, e persiste periodicamente + ao ocultar/sair.
+- Testes: `tests/save.test.ts` (round-trip, missing, JSON inválido, versão antiga, shape inválido, ids duplicados, erro de storage).
+- Validação: `npm run typecheck`, `npm test`, `npm run lint` passaram.
+- Commit sugerido: `feat: persist local save (DIMO-19)`
+- Conferir manualmente: `npm run dev`; ganhar XP/drops, fechar/reabrir e confirmar estado; corromper/alterar versão da chave `duality-idle:save` no localStorage e confirmar aviso + jogo inicia zerado.
