@@ -4,6 +4,7 @@ import { createHero, createMob, pickMob } from './entities';
 import {
   applyXp,
   createProgressionState,
+  heroStatsAtLevel,
   rollMobXp,
   type ProgressionState,
 } from './progression';
@@ -62,7 +63,14 @@ class CombatSimulation implements Simulation {
 
     this.config = config;
     this.rng = mulberry32(config.seed);
-    this.hero = createHero(config.hero);
+    this.hero = createHero(
+      heroStatsAtLevel(
+        config.hero,
+        config.heroGrowth,
+        this.progression.level,
+        config.heroModifiers,
+      ),
+    );
     this.mob = this.spawnMob();
   }
 

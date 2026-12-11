@@ -32,3 +32,12 @@ export {
   type HeroData,
   type HeroGrowthData,
 } from './combat';
+export {
+  loadTree,
+  parseTree,
+  TREE_SOURCE,
+  treeSchema,
+  type TreeDocument,
+  type TreeModData,
+  type TreeNodeData,
+} from './tree';

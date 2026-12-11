@@ -1,9 +1,10 @@
 ---
 id: DIMO-16
 title: '[M2A] Combate usa stats finais'
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-12-11T03:27:20Z'
+updated_date: '2026-12-11T11:30:23Z'
 labels: []
 dependencies:
   - DIMO-15
@@ -20,6 +21,6 @@ Fora de escopo: árvore, UI.
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 sem outros modificadores, mesma semente gera exatamente os mesmos eventos do Marco 1 (teste golden)
-- [ ] #2 nenhum stat é alterado fora de computeStats
+- [x] #1 sem outros modificadores, mesma semente gera exatamente os mesmos eventos do Marco 1 (teste golden)
+- [x] #2 nenhum stat é alterado fora de computeStats
 <!-- AC:END -->
