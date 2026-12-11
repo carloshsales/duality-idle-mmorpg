@@ -25,6 +25,23 @@ export {
   type XpCurveEntry,
   type XpCurveFormula,
 } from './progression';
+export {
+  attackIntervalSeconds,
+  combatantFromStats,
+  computeStats,
+  levelModifiers,
+  MAX_CRIT_CHANCE,
+  MIN_ATK,
+  MIN_ATTACK_SPEED,
+  MIN_CRIT_CHANCE,
+  MIN_DEF,
+  MIN_HP,
+  statsFromCombatant,
+  type ModifierType,
+  type StatModifier,
+  type StatName,
+  type Stats,
+} from './stats';
 export { CombatSafetyError, createSimulation, simulate, type Simulation } from './combat';
 export { createHero, createMob, pickMob } from './entities';
 export {

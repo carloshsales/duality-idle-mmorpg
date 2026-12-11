@@ -1,6 +1,7 @@
-﻿- DIMO-13 (concluída, teste manual OK): efeitos visuais de combate centralizados em `src/client/game-view/fx-config.ts` (`FX_ENABLED` desliga tudo); cores/durações nomeadas, sem regra de combate no cliente.
-- Ataque: antecipação + investida/recuo por evento `attack`, duração proporcional a `intervalTicks` (tempo lógico de tick, igual em x1/x2/x4). Dano flutuante por `damage` com cor por alvo (herói/mob) e destaque em crítico.
-- Mob com nome+nível; barra do herói em destaque. Popup `+XP` por `mobDeath.xp`; popup de drop por `drop` com cor por raridade (`RARITY_COLORS`).
-- `src/client/app.ts`: animações avançam com `view.update(TICK_MS)` por tick simulado (não delta real/frame).
-- Testes: `npm run typecheck` OK; `npm test -- --run tests/juice.test.ts tests/legibility.test.ts tests/game-view-modules.test.ts` OK (3 files, 24 tests); `npm run lint` OK. Não rodei suíte completa/dev/commit.
-- Commit sugerido: `feat(client): improve combat readability with event-driven fx`
+﻿- DIMO-17: criado `data/tree.json` (19 nos: origem + A1-A6/B1-B6/C1-C6, arestas + pontes A2-B1,B2-C1,C2-A1) conforme `specs/12-arvore.md`.
+- Validacao em `src/data/tree.ts` (zod + grafo): ids unicos, arestas existentes/bidirecionais/sem self/sem duplicata, raiz unica `origem` sem mods, todos alcancaveis da raiz, keystone com efeito negativo; exportado em `src/data/index.ts`.
+- `parseTree` lanca `DataValidationError` com arquivo/campo/motivo (ex.: `data/tree.json: nodes[1].kind: ...`).
+- Testes: `tests/tree-data.test.ts` cobre carga + cada regra (id duplicado, aresta inexistente, inalcancavel, keystone sem negativo) + bidirecional/raiz/campo invalido.
+- Suite: `npm test` OK (20 arquivos, 158 testes). `npm run typecheck` e `npm run lint` OK.
+- Sem UI/combate alterado; nao rodei `npm run dev`. Conferir manualmente: nao necessario (so dados/schema).
+- Commit sugerido: `feat(data): add skill tree schema and data`

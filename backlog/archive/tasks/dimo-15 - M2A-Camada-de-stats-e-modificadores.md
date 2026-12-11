@@ -1,9 +1,10 @@
 ---
 id: DIMO-15
 title: '[M2A] Camada de stats e modificadores'
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-12-11T03:27:04Z'
+updated_date: '2026-12-11T11:21:24Z'
 labels: []
 dependencies: []
 ordinal: 1000
@@ -19,8 +20,8 @@ Fora de escopo: integrar ao combate, UI, árvore.
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 ordem das fontes não altera o resultado
-- [ ] #2 fórmula flat/increased/more correta
-- [ ] #3 limites aplicados
-- [ ] #4 testes cobrem cada regra
+- [x] #1 ordem das fontes não altera o resultado
+- [x] #2 fórmula flat/increased/more correta
+- [x] #3 limites aplicados
+- [x] #4 testes cobrem cada regra
 <!-- AC:END -->

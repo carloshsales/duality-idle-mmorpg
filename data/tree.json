@@ -1,0 +1,193 @@
+﻿{
+  "nodes": [
+    {
+      "id": "origem",
+      "name": "Origem",
+      "kind": "small",
+      "x": 0,
+      "y": 0,
+      "edges": ["A1", "B1", "C1"],
+      "mods": []
+    },
+    {
+      "id": "A1",
+      "name": "Força",
+      "kind": "small",
+      "x": -1,
+      "y": -1,
+      "edges": ["origem", "A2", "C2"],
+      "mods": [{ "stat": "atk", "type": "increased", "value": 0.04 }]
+    },
+    {
+      "id": "A2",
+      "name": "Impacto",
+      "kind": "small",
+      "x": -2,
+      "y": -2,
+      "edges": ["A1", "A3", "B1"],
+      "mods": [{ "stat": "critChance", "type": "flat", "value": 0.03 }]
+    },
+    {
+      "id": "A3",
+      "name": "Poder",
+      "kind": "small",
+      "x": -3,
+      "y": -3,
+      "edges": ["A2", "A4"],
+      "mods": [{ "stat": "atk", "type": "increased", "value": 0.05 }]
+    },
+    {
+      "id": "A4",
+      "name": "Carrasco",
+      "kind": "notable",
+      "x": -4,
+      "y": -4,
+      "edges": ["A3", "A5"],
+      "mods": [
+        { "stat": "atk", "type": "increased", "value": 0.1 },
+        { "stat": "critMult", "type": "flat", "value": 0.15 }
+      ]
+    },
+    {
+      "id": "A5",
+      "name": "Precisão",
+      "kind": "small",
+      "x": -5,
+      "y": -5,
+      "edges": ["A4", "A6"],
+      "mods": [{ "stat": "critChance", "type": "flat", "value": 0.03 }]
+    },
+    {
+      "id": "A6",
+      "name": "Golpe Pesado",
+      "kind": "keystone",
+      "x": -6,
+      "y": -6,
+      "edges": ["A5"],
+      "mods": [
+        { "stat": "atk", "type": "more", "value": 0.6 },
+        { "stat": "attackSpeed", "type": "more", "value": -0.25 }
+      ]
+    },
+    {
+      "id": "B1",
+      "name": "Agilidade",
+      "kind": "small",
+      "x": 1,
+      "y": -1,
+      "edges": ["origem", "B2", "A2"],
+      "mods": [{ "stat": "attackSpeed", "type": "increased", "value": 0.04 }]
+    },
+    {
+      "id": "B2",
+      "name": "Celeridade",
+      "kind": "small",
+      "x": 2,
+      "y": -2,
+      "edges": ["B1", "B3", "C1"],
+      "mods": [{ "stat": "attackSpeed", "type": "increased", "value": 0.04 }]
+    },
+    {
+      "id": "B3",
+      "name": "Mãos Ágeis",
+      "kind": "notable",
+      "x": 3,
+      "y": -3,
+      "edges": ["B2", "B4"],
+      "mods": [
+        { "stat": "attackSpeed", "type": "increased", "value": 0.1 },
+        { "stat": "critChance", "type": "flat", "value": 0.02 }
+      ]
+    },
+    {
+      "id": "B4",
+      "name": "Ímpeto",
+      "kind": "small",
+      "x": 4,
+      "y": -4,
+      "edges": ["B3", "B5"],
+      "mods": [{ "stat": "attackSpeed", "type": "increased", "value": 0.04 }]
+    },
+    {
+      "id": "B5",
+      "name": "Vigor",
+      "kind": "small",
+      "x": 5,
+      "y": -5,
+      "edges": ["B4", "B6"],
+      "mods": [{ "stat": "atk", "type": "increased", "value": 0.05 }]
+    },
+    {
+      "id": "B6",
+      "name": "Frenesi",
+      "kind": "keystone",
+      "x": 6,
+      "y": -6,
+      "edges": ["B5"],
+      "mods": [
+        { "stat": "attackSpeed", "type": "more", "value": 0.35 },
+        { "stat": "atk", "type": "more", "value": -0.2 }
+      ]
+    },
+    {
+      "id": "C1",
+      "name": "Vigor",
+      "kind": "small",
+      "x": 0,
+      "y": 1,
+      "edges": ["origem", "C2", "B2"],
+      "mods": [{ "stat": "hp", "type": "increased", "value": 0.06 }]
+    },
+    {
+      "id": "C2",
+      "name": "Guarda",
+      "kind": "small",
+      "x": -1,
+      "y": 2,
+      "edges": ["C1", "C3", "A1"],
+      "mods": [{ "stat": "def", "type": "flat", "value": 2 }]
+    },
+    {
+      "id": "C3",
+      "name": "Resistência",
+      "kind": "small",
+      "x": -1,
+      "y": 3,
+      "edges": ["C2", "C4"],
+      "mods": [{ "stat": "hp", "type": "increased", "value": 0.06 }]
+    },
+    {
+      "id": "C4",
+      "name": "Pele Dura",
+      "kind": "notable",
+      "x": -1,
+      "y": 4,
+      "edges": ["C3", "C5"],
+      "mods": [
+        { "stat": "hp", "type": "increased", "value": 0.12 },
+        { "stat": "def", "type": "flat", "value": 3 }
+      ]
+    },
+    {
+      "id": "C5",
+      "name": "Couraça",
+      "kind": "small",
+      "x": -1,
+      "y": 5,
+      "edges": ["C4", "C6"],
+      "mods": [{ "stat": "def", "type": "flat", "value": 2 }]
+    },
+    {
+      "id": "C6",
+      "name": "Inabalável",
+      "kind": "keystone",
+      "x": -1,
+      "y": 6,
+      "edges": ["C5"],
+      "mods": [
+        { "stat": "hp", "type": "more", "value": 0.3 },
+        { "stat": "attackSpeed", "type": "more", "value": -0.15 }
+      ]
+    }
+  ]
+}

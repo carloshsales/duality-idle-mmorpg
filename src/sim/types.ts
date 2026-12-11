@@ -1,5 +1,6 @@
 import type { Inventory } from './drops';
 import type { ProgressionState, XpCurve } from './progression';
+import type { StatModifier } from './stats';
 
 /** Quem participa de um combate. */
 export type EntityKind =
@@ -61,6 +62,12 @@ export interface CombatConfig {
   readonly hero: CombatantConfig;
   /** Crescimento dos atributos do herói a cada nível. */
   readonly heroGrowth: HeroGrowth;
+  /**
+   * Modificadores extras do herói (ex.: árvore de habilidades).
+   *
+   * São aplicados por cima do crescimento por nível, sempre via `computeStats`.
+   */
+  readonly heroModifiers?: readonly StatModifier[];
   readonly mobs: readonly MobConfig[];
   /** Ticks entre a morte de um mob e o nascimento do próximo. */
   readonly mobRespawnTicks: number;

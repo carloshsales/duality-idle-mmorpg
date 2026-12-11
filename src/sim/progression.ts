@@ -1,4 +1,11 @@
 import type { Rng } from './rng';
+import {
+  combatantFromStats,
+  computeStats,
+  levelModifiers,
+  statsFromCombatant,
+  type StatModifier,
+} from './stats';
 import type { CombatantConfig, HeroGrowth } from './types';
 
 /** Curva de XP por nível. */
@@ -137,22 +144,16 @@ export function rollMobXp(baseXp: number, rng: Rng, variation: number): number {
 /**
  * Aplica o crescimento por nível aos atributos do herói.
  *
- * O nível 1 usa os atributos base; cada nível acima soma `hpPerLevel` de HP
- * e `atkPerLevel` de ATK. É pura e não consome RNG.
+ * O crescimento vira modificadores flat (`levelModifiers`) e passa por
+ * `computeStats`, junto de quaisquer modificadores extras (ex.: árvore).
+ * É pura e não consome RNG.
  */
 export function heroStatsAtLevel(
   base: CombatantConfig,
   growth: HeroGrowth,
   level: number,
+  extraModifiers: readonly StatModifier[] = [],
 ): CombatantConfig {
-  if (!Number.isInteger(level) || level < 1) {
-    throw new Error('level deve ser um inteiro >= 1.');
-  }
-
-  const steps = level - 1;
-  return {
-    ...base,
-    maxHp: base.maxHp + growth.hpPerLevel * steps,
-    atk: base.atk + growth.atkPerLevel * steps,
-  };
+  const modifiers = [...levelModifiers(growth, level), ...extraModifiers];
+  return combatantFromStats(computeStats(statsFromCombatant(base), modifiers), base);
 }
