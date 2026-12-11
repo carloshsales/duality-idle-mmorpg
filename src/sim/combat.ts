@@ -1,4 +1,4 @@
-import { rollDamage } from './damage';
+﻿import { rollDamage } from './damage';
 import { addItems, createInventory, rollDrops, type Inventory } from './drops';
 import { createHero, createMob, pickMob } from './entities';
 import {
@@ -19,7 +19,7 @@ import type {
   SimEvent,
   SimState,
 } from './types';
-import { assert, validateCombatConfig } from './validation';
+import { assert, validateCombatConfig, validateProgressionState } from './validation';
 
 /** Erro lançado quando uma luta ultrapassa o limite de segurança de ticks. */
 export class CombatSafetyError extends Error {
@@ -27,9 +27,7 @@ export class CombatSafetyError extends Error {
   readonly maxTicksPerFight: number;
 
   constructor(elapsedTicks: number, maxTicksPerFight: number) {
-    super(
-      `Luta excedeu o limite de segurança de ${maxTicksPerFight} ticks (${elapsedTicks} ticks).`,
-    );
+    super(`Luta excedeu o limite de segurança de ${maxTicksPerFight} ticks (${elapsedTicks} ticks).`);
     this.name = 'CombatSafetyError';
     this.elapsedTicks = elapsedTicks;
     this.maxTicksPerFight = maxTicksPerFight;
@@ -55,21 +53,27 @@ class CombatSimulation implements Simulation {
   private fightStartTick = 0;
   private nextMobTick: number | null = null;
   private heroReviveTick: number | null = null;
-  private progression: ProgressionState = createProgressionState();
-  private inventory: Inventory = createInventory();
+  private progression: ProgressionState;
+  private inventory: Inventory;
 
   constructor(config: CombatConfig) {
     validateCombatConfig(config);
 
     this.config = config;
     this.rng = mulberry32(config.seed);
+    this.progression = config.initialProgression ?? createProgressionState();
+    if (config.initialProgression) {
+      validateProgressionState(config.xpCurve, this.progression);
+    }
+    this.inventory = config.initialInventory ?? createInventory();
+    if (config.initialInventory) {
+      for (const [id, count] of this.inventory.entries()) {
+        assert(typeof id === 'string' && id.length > 0, 'inventory: id de item inválido.');
+        assert(Number.isInteger(count) && count > 0, `inventory[${id}]: quantidade deve ser inteiro > 0.`);
+      }
+    }
     this.hero = createHero(
-      heroStatsAtLevel(
-        config.hero,
-        config.heroGrowth,
-        this.progression.level,
-        config.heroModifiers,
-      ),
+      heroStatsAtLevel(config.hero, config.heroGrowth, this.progression.level, config.heroModifiers),
     );
     this.mob = this.spawnMob();
   }
@@ -85,10 +89,7 @@ class CombatSimulation implements Simulation {
   }
 
   run(totalTicks: number): SimEvent[] {
-    assert(
-      Number.isInteger(totalTicks) && totalTicks >= 0,
-      'totalTicks deve ser um inteiro >= 0.',
-    );
+    assert(Number.isInteger(totalTicks) && totalTicks >= 0, 'totalTicks deve ser um inteiro >= 0.');
 
     const events: SimEvent[] = [];
     for (let i = 0; i < totalTicks; i += 1) {
@@ -190,10 +191,7 @@ class CombatSimulation implements Simulation {
    * A ordem de consumo do RNG é: primeiro os drops, depois o XP. O evento
    * `mobDeath` é emitido pelo chamador, antes dos eventos de drop e levelUp.
    */
-  private grantRewards(
-    deadMob: MobState,
-    tick: number,
-  ): { xp: number; events: SimEvent[] } {
+  private grantRewards(deadMob: MobState, tick: number): { xp: number; events: SimEvent[] } {
     const events: SimEvent[] = [];
     const drops = rollDrops(this.dropsOf(deadMob.mobId), this.rng);
     for (const item of drops) {
@@ -206,11 +204,7 @@ class CombatSimulation implements Simulation {
       );
     }
 
-    const xpGained = rollMobXp(
-      this.xpOf(deadMob.mobId),
-      this.rng,
-      this.config.xpVariation,
-    );
+    const xpGained = rollMobXp(this.xpOf(deadMob.mobId), this.rng, this.config.xpVariation);
     const result = applyXp(this.config.xpCurve, this.progression, xpGained);
     this.progression = result.state;
 

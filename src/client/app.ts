@@ -1,15 +1,16 @@
-﻿import './styles.css';
-
-import { createCombatConfig, loadDrops, loadMobs } from '../data';
-import { createSimulation, TICK_MS } from '../sim';
+﻿import { createCombatConfig, loadDrops, loadMobs, loadTree } from '../data';
+import { createSimulation, TICK_MS, treeModifiers, type ProgressionState } from '../sim';
 import { DEV_MODE, isDebugRequested } from './dev-mode';
 import { createGameView } from './game-view';
 import { createHud, type DropDisplay } from './hud';
+import { buildSaveData, deserializeInventory, loadSave, saveGame } from './save';
 import { createSpeedControl, speedControlMarkup } from './speed-control';
 import { createStopwatch, stopwatchMarkup, type Stopwatch } from './stopwatch';
 
 /** Ticks processados no máximo por frame em x1, para não travar ao voltar de outra aba. */
 const MAX_TICKS_PER_FRAME = 12;
+/** Intervalo mínimo entre gravações (ms reais). */
+const SAVE_INTERVAL_MS = 2000;
 
 /**
  * Monta o cliente do Marco 1.
@@ -65,7 +66,60 @@ export function mountApp(root: HTMLElement): void {
     { dropItems, xpCurve: config.xpCurve },
   );
 
-  const simulation = createSimulation(config);
+  // Restaura save (localStorage). Save inválido/antigo é descartado com aviso.
+  const storage = getStorage();
+  const loaded = storage ? loadSave(storage) : { ok: false as const, reason: 'missing' as const };
+  let allocatedNodeIds: string[] = [];
+  let initialProgression: ProgressionState | undefined;
+  let initialInventory: ReturnType<typeof deserializeInventory> | undefined;
+  let heroModifiers = undefined;
+  let saveWarning: string | null = null;
+
+  if (loaded.ok) {
+    const treeNodes = loadTree().nodes;
+    const nodeIds = new Set(treeNodes.map((n) => n.id));
+    const validIds = loaded.data.allocatedNodeIds.filter((id) => nodeIds.has(id) && id !== 'origem');
+    const uniqueIds = Array.from(new Set(validIds));
+    // Só aplica nós se o custo (1 por nó) cabe no nível salvo.
+    const affordable = uniqueIds.slice(0, Math.max(0, loaded.data.progression.level - 1));
+
+    // Valida progressão contra a curva atual; se não couber, descarta com aviso.
+    const level = loaded.data.progression.level;
+    const levelOk = level >= 1 && level <= config.xpCurve.maxLevel;
+    const entry = config.xpCurve.levels.find((l) => l.level === level);
+    const xpInLevelOk =
+      levelOk && entry
+        ? level >= config.xpCurve.maxLevel
+          ? loaded.data.progression.xpInLevel === 0
+          : loaded.data.progression.xpInLevel >= 0 && loaded.data.progression.xpInLevel < entry.xpToNext
+        : false;
+
+    if (levelOk && xpInLevelOk) {
+      allocatedNodeIds = affordable;
+      initialProgression = loaded.data.progression;
+      initialInventory = deserializeInventory(loaded.data.inventory);
+      heroModifiers = treeModifiers(treeNodes, { allocated: affordable });
+    } else {
+      saveWarning = 'Save incompatível com a versão atual. Começando do zero.';
+    }
+  } else if (loaded.reason !== 'missing') {
+    saveWarning = 'Save inválido ou de versão antiga. Começando do zero.';
+  }
+
+  const simulation = createSimulation({
+    ...config,
+    ...(heroModifiers ? { heroModifiers } : {}),
+    ...(initialProgression ? { initialProgression } : {}),
+    ...(initialInventory ? { initialInventory } : {}),
+  });
+
+  if (saveWarning) {
+    // Exibe aviso sem quebrar o jogo.
+    const status = getElement(root, '#hud-status');
+    status.textContent = saveWarning;
+    status.dataset.tone = 'danger';
+  }
+
   const resizeObserver = new ResizeObserver(() => view.resize());
   resizeObserver.observe(canvas);
   view.resize();
@@ -74,11 +128,8 @@ export function mountApp(root: HTMLElement): void {
   let accumulator = 0;
   let stopwatch: Stopwatch | null = null;
   let readSpeed = (): number => 1;
+  let lastSaveAt = performance.now();
 
-  // Ferramentas de teste: só existem em build de desenvolvimento (ou com
-  // `?debug`, que também só vale em desenvolvimento). Como `DEV_MODE` vira
-  // `false` na produção, o bundler descarta este bloco e os módulos de
-  // depuração inteiros do bundle publicado.
   if (DEV_MODE) {
     if (isDebugRequested(window.location.search)) {
       document.documentElement.dataset.debug = 'true';
@@ -99,6 +150,27 @@ export function mountApp(root: HTMLElement): void {
     });
     readSpeed = () => speedControl.speed;
   }
+
+  function persistNow(): void {
+    if (!storage) return;
+    const s = simulation.state;
+    saveGame(
+      storage,
+      buildSaveData({
+        level: s.progression.level,
+        xp: s.progression.xp,
+        xpInLevel: s.progression.xpInLevel,
+        inventory: s.inventory,
+        allocatedNodeIds,
+      }),
+    );
+  }
+
+  // Salva ao sair/ocultar a aba (melhor esforço).
+  window.addEventListener('beforeunload', persistNow);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') persistNow();
+  });
 
   function frame(now: number): void {
     const delta = Math.min(now - lastFrame, 250);
@@ -130,6 +202,11 @@ export function mountApp(root: HTMLElement): void {
     stopwatch?.tick(delta);
     stopwatch?.render(state);
 
+    if (now - lastSaveAt >= SAVE_INTERVAL_MS) {
+      persistNow();
+      lastSaveAt = now;
+    }
+
     requestAnimationFrame(frame);
   }
 
@@ -137,6 +214,14 @@ export function mountApp(root: HTMLElement): void {
   view.render(state);
   hud.render(state);
   requestAnimationFrame(frame);
+}
+
+function getStorage(): Storage | null {
+  try {
+    return window.localStorage;
+  } catch {
+    return null;
+  }
 }
 
 function getElement<T extends HTMLElement = HTMLElement>(root: HTMLElement, selector: string): T {
