@@ -1,10 +1,10 @@
 ---
 id: DIMO-18
 title: '[M2A] Alocação de nós'
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-12-11T03:27:22Z'
-updated_date: '2026-12-11T03:28:04Z'
+updated_date: '2026-12-11T11:41:16Z'
 labels: []
 dependencies:
   - DIMO-16
@@ -22,9 +22,9 @@ Fora de escopo: UI, persistência.
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 só aloca nó adjacente
-- [ ] #2 remover não desconecta nada
-- [ ] #3 respec devolve tudo
-- [ ] #4 pontos = (nível - 1) - alocados
-- [ ] #5 testes cobrem cada regra e casos de borda (sem pontos, nó raiz, nó já alocado)
+- [x] #1 só aloca nó adjacente
+- [x] #2 remover não desconecta nada
+- [x] #3 respec devolve tudo
+- [x] #4 pontos = (nível - 1) - alocados
+- [x] #5 testes cobrem cada regra e casos de borda (sem pontos, nó raiz, nó já alocado)
 <!-- AC:END -->
