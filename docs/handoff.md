@@ -1,7 +1,7 @@
-﻿- DIMO-17: criado `data/tree.json` (19 nos: origem + A1-A6/B1-B6/C1-C6, arestas + pontes A2-B1,B2-C1,C2-A1) conforme `specs/12-arvore.md`.
-- Validacao em `src/data/tree.ts` (zod + grafo): ids unicos, arestas existentes/bidirecionais/sem self/sem duplicata, raiz unica `origem` sem mods, todos alcancaveis da raiz, keystone com efeito negativo; exportado em `src/data/index.ts`.
-- `parseTree` lanca `DataValidationError` com arquivo/campo/motivo (ex.: `data/tree.json: nodes[1].kind: ...`).
-- Testes: `tests/tree-data.test.ts` cobre carga + cada regra (id duplicado, aresta inexistente, inalcancavel, keystone sem negativo) + bidirecional/raiz/campo invalido.
-- Suite: `npm test` OK (20 arquivos, 158 testes). `npm run typecheck` e `npm run lint` OK.
-- Sem UI/combate alterado; nao rodei `npm run dev`. Conferir manualmente: nao necessario (so dados/schema).
-- Commit sugerido: `feat(data): add skill tree schema and data`
+﻿- DIMO-18: criado `src/sim/tree.ts` (puro): `allocate`, `deallocate`, `respec`, `availablePoints`, `isAllocated`, `treeModifiers`, `TREE_ROOT_ID`; exportado em `src/sim/index.ts`.
+- Estado `TreeState.allocated` guarda só nós pagos (raiz `origem` é implícita, custo zero). Ações devolvem `{ ok, state }` ou `{ ok: false, error }` (`root`, `already-allocated`, `not-allocated`, `unknown-node`, `not-adjacent`, `no-points`, `disconnects`).
+- Regras: 1 ponto por nó; aloca só adjacente a alocado/raiz; remove só se os restantes continuam ligados à raiz; respec zera; pontos = `(nível - 1) - alocados`; mods com fonte `tree:<id>` na ordem do grafo.
+- Testes: `tests/tree.test.ts` (27) cobrem cada regra e bordas (sem pontos, raiz, já alocado, não adjacente, remoção que desconecta, caminho alternativo, respec, imutabilidade).
+- Suite do arquivo OK; `npm run typecheck` e `npx eslint` nos arquivos novos OK.
+- Sem UI/persistência/combate alterado; não rodei `npm run dev`. Conferir manualmente: nada visual nesta task.
+- Commit sugerido: `feat(sim): implement skill tree allocation and respec`

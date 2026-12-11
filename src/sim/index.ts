@@ -42,6 +42,21 @@ export {
   type StatName,
   type Stats,
 } from './stats';
+export {
+  allocate,
+  availablePoints,
+  createTreeState,
+  deallocate,
+  isAllocated,
+  respec,
+  treeModifiers,
+  TREE_ROOT_ID,
+  type TreeError,
+  type TreeModifier,
+  type TreeNode,
+  type TreeResult,
+  type TreeState,
+} from './tree';
 export { CombatSafetyError, createSimulation, simulate, type Simulation } from './combat';
 export { createHero, createMob, pickMob } from './entities';
 export {
