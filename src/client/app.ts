@@ -1,13 +1,14 @@
-import './styles.css';
+﻿import './styles.css';
 
 import { createCombatConfig, loadDrops, loadMobs } from '../data';
 import { createSimulation, TICK_MS } from '../sim';
 import { DEV_MODE, isDebugRequested } from './dev-mode';
 import { createGameView } from './game-view';
 import { createHud, type DropDisplay } from './hud';
+import { createSpeedControl, speedControlMarkup } from './speed-control';
 import { createStopwatch, stopwatchMarkup, type Stopwatch } from './stopwatch';
 
-/** Ticks processados no máximo por frame, para não travar ao voltar de outra aba. */
+/** Ticks processados no máximo por frame em x1, para não travar ao voltar de outra aba. */
 const MAX_TICKS_PER_FRAME = 12;
 
 /**
@@ -72,16 +73,18 @@ export function mountApp(root: HTMLElement): void {
   let lastFrame = performance.now();
   let accumulator = 0;
   let stopwatch: Stopwatch | null = null;
+  let readSpeed = (): number => 1;
 
-  // O cronômetro é ferramenta de teste: só existe em build de desenvolvimento
-  // (ou com `?debug`, que também só vale em desenvolvimento). Como `DEV_MODE`
-  // vira `false` na produção, o bundler descarta este bloco e o módulo do
-  // cronômetro inteiro do bundle publicado.
+  // Ferramentas de teste: só existem em build de desenvolvimento (ou com
+  // `?debug`, que também só vale em desenvolvimento). Como `DEV_MODE` vira
+  // `false` na produção, o bundler descarta este bloco e os módulos de
+  // depuração inteiros do bundle publicado.
   if (DEV_MODE) {
     if (isDebugRequested(window.location.search)) {
       document.documentElement.dataset.debug = 'true';
     }
     getElement(root, '#game-root').insertAdjacentHTML('afterbegin', stopwatchMarkup());
+    getElement(root, '#game-root').insertAdjacentHTML('afterbegin', speedControlMarkup());
     stopwatch = createStopwatch(
       {
         root: getElement(root, '#stopwatch'),
@@ -90,29 +93,40 @@ export function mountApp(root: HTMLElement): void {
       },
       { xpCurve: config.xpCurve },
     );
+    const speedControl = createSpeedControl({
+      root: getElement(root, '#speed-control'),
+      buttons: Array.from(root.querySelectorAll<HTMLButtonElement>('[data-speed]')),
+    });
+    readSpeed = () => speedControl.speed;
   }
 
   function frame(now: number): void {
     const delta = Math.min(now - lastFrame, 250);
     lastFrame = now;
-    accumulator += delta;
+    const activeSpeed = readSpeed();
+    accumulator += delta * activeSpeed;
 
     let steps = 0;
-    while (accumulator >= TICK_MS && steps < MAX_TICKS_PER_FRAME) {
+    const maxSteps = MAX_TICKS_PER_FRAME * activeSpeed;
+    while (accumulator >= TICK_MS && steps < maxSteps) {
       accumulator -= TICK_MS;
       const events = simulation.step();
       view.handleEvents(events);
       hud.handleEvents(events);
+      // Animações avançam pelo tempo lógico do tick (não pelo frame real),
+      // então ficam idênticas em x1/x2/x4: a velocidade só muda quantos ticks
+      // rodam por frame, nunca o conteúdo da simulação.
+      view.update(TICK_MS);
       steps += 1;
     }
-    if (steps === MAX_TICKS_PER_FRAME) {
+    if (steps === maxSteps) {
       accumulator = 0;
     }
 
-    view.update(delta);
     const state = simulation.state;
     view.render(state);
     hud.render(state);
+    // O cronômetro mede tempo real de jogo (não ticks acelerados).
     stopwatch?.tick(delta);
     stopwatch?.render(state);
 
@@ -125,10 +139,7 @@ export function mountApp(root: HTMLElement): void {
   requestAnimationFrame(frame);
 }
 
-function getElement<T extends HTMLElement = HTMLElement>(
-  root: HTMLElement,
-  selector: string,
-): T {
+function getElement<T extends HTMLElement = HTMLElement>(root: HTMLElement, selector: string): T {
   const element = root.querySelector<T>(selector);
   if (element === null) {
     throw new Error(`Elemento "${selector}" não encontrado.`);

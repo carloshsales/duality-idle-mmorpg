@@ -1,4 +1,11 @@
-import type { ItemRarity, SimEvent } from '../../sim';
+﻿import type { ItemRarity, SimEvent } from '../../sim';
+import {
+  DROP_POPUP_SIZE,
+  RARITY_COLORS,
+  REWARD_MS,
+  XP_COLOR,
+  XP_POPUP_SIZE,
+} from './fx-config';
 import { STAGE_WIDTH } from './stage';
 
 /**
@@ -8,22 +15,7 @@ import { STAGE_WIDTH } from './stage';
  * drop e não decide grau de item: ele só mostra o que veio no evento.
  */
 
-/** Tempo de vida de um popup de recompensa. */
-export const REWARD_MS = 1_600;
-
-/** Cor do popup de XP. */
-export const XP_COLOR = '#7fd6ff';
-/** Cor do popup de drop, por grau do item. */
-export const RARITY_COLORS: Readonly<Record<ItemRarity, string>> = {
-  comum: '#9fb0d8',
-  incomum: '#57d68a',
-  raro: '#ffd76a',
-};
-
-/** Tamanho da fonte do popup de XP. */
-const XP_SIZE = 26;
-/** Tamanho da fonte do popup de drop. */
-const DROP_SIZE = 24;
+export { RARITY_COLORS, REWARD_MS, XP_COLOR };
 
 /** Um popup de recompensa em tela. */
 export interface RewardPopup {
@@ -109,7 +101,10 @@ export interface RewardReactions {
 export type ItemNames = ReadonlyMap<string, string>;
 
 /** Cria as reações de recompensa. */
-export function createRewardReactions(itemNames: ItemNames = new Map()): RewardReactions {
+export function createRewardReactions(
+  itemNames: ItemNames = new Map(),
+  enabled = true,
+): RewardReactions {
   const rewards = createRewards();
   let step = 0;
 
@@ -128,19 +123,19 @@ export function createRewardReactions(itemNames: ItemNames = new Map()): RewardR
 
   return {
     handleEvents(events) {
+      if (!enabled) {
+        return;
+      }
+
       for (const event of events) {
         switch (event.type) {
           case 'mobDeath':
             if (event.xp > 0) {
-              push(`+${event.xp} XP`, XP_COLOR, XP_SIZE);
+              push(`+${event.xp} XP`, XP_COLOR, XP_POPUP_SIZE);
             }
             break;
           case 'drop':
-            push(
-              itemNames.get(event.itemId) ?? event.itemId,
-              rarityColor(event.rarity),
-              DROP_SIZE,
-            );
+            push(itemNames.get(event.itemId) ?? event.itemId, rarityColor(event.rarity), DROP_POPUP_SIZE);
             break;
           default:
             break;

@@ -41,3 +41,5 @@
 - Passe: não dá tempo offline. Opções em estudo: slots, perfis de automação, filtros
   de coleta, bônus pequenos de XP/drop (sem poder bruto no PvP).
 - Launcher (Tauri/Electron/Steam/Android): adiado. Código do cliente neutro ao invólucro.
+- Nunca arquive, apague nem edite tasks Done ou arquivadas.
+- Ao listar tasks, filtre por status (ex.: só To Do e In Progress). Não leia tasks arquivadas.

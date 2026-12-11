@@ -1,5 +1,5 @@
-import type { SimEvent, SimState } from '../sim';
-import { createJuice } from './juice';
+﻿import type { SimEvent, SimState } from '../sim';
+import { createJuice, JUICE_ENABLED } from './juice';
 import { drawBackground } from './game-view/background';
 import { drawCombatant } from './game-view/combatants';
 import { drawHeroHpBar, drawHpBar, drawLabel, drawMobLabel } from './game-view/bars';
@@ -29,7 +29,8 @@ export interface GameViewOptions {
  */
 export interface GameView {
   handleEvents(events: readonly SimEvent[]): void;
-  update(deltaMs: number): void;
+  /** Avança animações pelo tempo lógico da simulação (ms de ticks). */
+  update(simMs: number): void;
   render(state: SimState): void;
   resize(): void;
 }
@@ -56,6 +57,7 @@ export function createGameView(
   const reactions = createEventReactions(
     (amount, crit) => juice.damageNumber(amount, crit),
     options.itemNames,
+    JUICE_ENABLED,
   );
 
   function resize(): void {
@@ -77,9 +79,10 @@ export function createGameView(
     reactions.handleEvents(events);
   }
 
-  function update(deltaMs: number): void {
-    const delta = Math.max(0, Math.min(deltaMs, 100));
-
+  function update(simMs: number): void {
+    // Tempo lógico da simulação: animações avançam junto com os ticks, então
+    // o resultado visual é idêntico em x1, x2 e x4.
+    const delta = Math.max(0, simMs);
     juice.update(delta);
     reactions.update(delta);
   }

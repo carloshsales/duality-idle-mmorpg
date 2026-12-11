@@ -9,12 +9,12 @@ zod. Nenhum valor de balanceamento fica hardcoded no código.
 - `index.ts`: reexporta tudo, inclusive o erro do módulo próprio.
 
 ## data/mobs.json (valores iniciais)
-slime:  HP 30,  ATK 4,  DEF 0, intervalo 1.5 s, xp 10, peso 60
-goblin: HP 60,  ATK 8,  DEF 1, intervalo 1.2 s, xp 25, peso 30
-orc:    HP 140, ATK 14, DEF 3, intervalo 1.5 s, xp 70, peso 10
+slime:  Nv 1, HP 30,  ATK 4,  DEF 0, intervalo 1.5 s, xp 10, peso 60
+goblin: Nv 3, HP 60,  ATK 8,  DEF 1, intervalo 1.2 s, xp 25, peso 30
+orc:    Nv 5, HP 140, ATK 14, DEF 3, intervalo 1.5 s, xp 70, peso 10
 
 Formato de cada mob (validado por zod):
-{ "id": "slime", "name": "Slime", "hp": 30, "atk": 4, "def": 0,
+{ "id": "slime", "name": "Slime", "level": 1, "hp": 30, "atk": 4, "def": 0,
   "attackSeconds": 1.5, "critChance": 0, "critMultiplier": 1, "xp": 10,
   "spawnWeight": 60, "drops": ["slime_gel"] }
 

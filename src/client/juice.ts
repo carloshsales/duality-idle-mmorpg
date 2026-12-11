@@ -1,51 +1,32 @@
-import { TICK_MS, type EntityKind, type SimEvent } from '../sim';
+﻿import type { EntityKind, SimEvent } from '../sim';
+import { TICK_MS } from '../sim';
+import {
+  ANTICIPATION_DISTANCE,
+  ANTICIPATION_RATIO,
+  CRIT_DAMAGE_SIZE,
+  DAMAGE_SIZE,
+  FLASH_MS,
+  FX_ENABLED,
+  KNOCKBACK_DISTANCE,
+  KNOCKBACK_MS,
+  LUNGE_DISTANCE,
+  MAX_STRIKE_MS,
+  MIN_STRIKE_MS,
+  SHAKE_MS,
+  SHAKE_STRENGTH,
+  STRIKE_RATIO,
+} from './game-view/fx-config';
 
-/**
- * Liga ou desliga todos os efeitos de legibilidade do combate de uma vez.
- *
- * Com `false`, os eventos continuam chegando, mas investida, antecipação,
- * recuo, flash, tremor, números de dano e popups são ignorados.
- */
-export const JUICE_ENABLED = true;
-
-/**
- * Fração do intervalo de ataque usada na animação do golpe.
- *
- * A animação acompanha o ritmo de cada combatente: um golpe lento é mais
- * demorado que um golpe rápido, mas nunca ocupa o intervalo inteiro.
- */
-export const STRIKE_RATIO = 0.25;
-
-/** Duração mínima da animação de golpe. */
-export const MIN_STRIKE_MS = 140;
-
-/** Duração máxima da animação de golpe. */
-export const MAX_STRIKE_MS = 420;
-
-/**
- * Fração do intervalo de ataque reservada para a antecipação (wind-up).
- *
- * O combatente recua um pouco antes de investir, o que dá tempo de o jogador
- * ler quem atacou.
- */
-export const ANTICIPATION_RATIO = 0.28;
-
-/** Duração do flash branco ao ser atingido. */
-export const FLASH_MS = 160;
-/** Duração do recuo ao ser atingido. */
-export const KNOCKBACK_MS = 220;
-/** Duração do tremor de tela em crítico. */
-export const SHAKE_MS = 260;
-
-const LUNGE_DISTANCE = 22;
-const KNOCKBACK_DISTANCE = 16;
-const SHAKE_STRENGTH = 7;
-/** Recuo durante a antecipação, em pixels do palco. */
-const ANTICIPATION_DISTANCE = 7;
-/** Tamanho do número de dano normal. */
-export const DAMAGE_SIZE = 27;
-/** Tamanho do número de dano em crítico. */
-export const CRIT_DAMAGE_SIZE = 38;
+export {
+  ANTICIPATION_RATIO,
+  CRIT_DAMAGE_SIZE,
+  DAMAGE_SIZE,
+  FX_ENABLED as JUICE_ENABLED,
+  KNOCKBACK_MS,
+  MAX_STRIKE_MS,
+  MIN_STRIKE_MS,
+  SHAKE_MS,
+};
 
 /** Deslocamento do tremor de tela, em pixels do palco. */
 export interface ScreenShake {
@@ -62,6 +43,7 @@ export interface DamageNumber {
 /** Efeitos visuais derivados dos eventos da simulação. */
 export interface Juice {
   handleEvents(events: readonly SimEvent[]): void;
+  /** Avança o tempo lógico (ms de simulação), não frames. */
   update(deltaMs: number): void;
   /** Investida do atacante, já com o sinal da direção. */
   lungeOffset(kind: EntityKind): number;
@@ -76,7 +58,7 @@ export interface Juice {
 }
 
 export interface JuiceOptions {
-  /** Padrão: {@link JUICE_ENABLED}. */
+  /** Padrão: {@link FX_ENABLED}. */
   readonly enabled?: boolean;
 }
 
@@ -98,24 +80,21 @@ export function strikeDuration(intervalTicks: number): number {
 
 /** Estado da animação de ataque de um combatente. */
 interface AttackAnimation {
-  /** Tempo decorrido desde o evento de ataque. */
+  /** Tempo decorrido desde o evento de ataque (ms lógicos). */
   age: number;
   /** Duração total da animação (antecipação + investida). */
   duration: number;
 }
 
 export function createJuice(options: JuiceOptions = {}): Juice {
-  const enabled = options.enabled ?? JUICE_ENABLED;
+  const enabled = options.enabled ?? FX_ENABLED;
 
   const attack: Record<EntityKind, AttackAnimation> = {
     hero: { age: MAX_STRIKE_MS, duration: MAX_STRIKE_MS },
     mob: { age: MAX_STRIKE_MS, duration: MAX_STRIKE_MS },
   };
   const flashAge: Record<EntityKind, number> = { hero: FLASH_MS, mob: FLASH_MS };
-  const knockbackAge: Record<EntityKind, number> = {
-    hero: KNOCKBACK_MS,
-    mob: KNOCKBACK_MS,
-  };
+  const knockbackAge: Record<EntityKind, number> = { hero: KNOCKBACK_MS, mob: KNOCKBACK_MS };
   let shakeAge = SHAKE_MS;
 
   function handleEvents(events: readonly SimEvent[]): void {
@@ -128,8 +107,7 @@ export function createJuice(options: JuiceOptions = {}): Juice {
         case 'attack': {
           // A animação acompanha o ritmo de cada combatente: o intervalo de
           // ataque vem da simulação, então o cliente não decide nada.
-          const duration = strikeDuration(event.intervalTicks);
-          attack[event.source] = { age: 0, duration };
+          attack[event.source] = { age: 0, duration: strikeDuration(event.intervalTicks) };
           break;
         }
         case 'damage':
@@ -147,7 +125,6 @@ export function createJuice(options: JuiceOptions = {}): Juice {
 
   function update(deltaMs: number): void {
     const delta = Math.max(0, deltaMs);
-
     for (const kind of ['hero', 'mob'] as const) {
       attack[kind].age = Math.min(attack[kind].age + delta, attack[kind].duration);
       flashAge[kind] = Math.min(flashAge[kind] + delta, FLASH_MS);
@@ -156,12 +133,7 @@ export function createJuice(options: JuiceOptions = {}): Juice {
     shakeAge = Math.min(shakeAge + delta, SHAKE_MS);
   }
 
-  /**
-   * Investida do atacante: antecipação (recuo curto) seguida da investida.
-   *
-   * @param kind de quem está atacando.
-   * @param now tempo decorrido desde o evento de ataque.
-   */
+  /** Investida do atacante: antecipação (recuo curto) seguida da investida. */
   function lungeFor(kind: EntityKind, now: number): number {
     const animation = attack[kind];
     const anticipationMs = animation.duration * ANTICIPATION_RATIO;
@@ -206,7 +178,6 @@ export function createJuice(options: JuiceOptions = {}): Juice {
       if (!enabled || shakeAge >= SHAKE_MS) {
         return NO_SHAKE;
       }
-
       const decay = 1 - shakeAge / SHAKE_MS;
       return {
         x: Math.sin(shakeAge * 0.09 + 1.1) * SHAKE_STRENGTH * decay,

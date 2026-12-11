@@ -1,22 +1,18 @@
-import type { SimEvent } from '../../sim';
+﻿import type { SimEvent } from '../../sim';
 import type { DamageNumber } from '../juice';
 import { createBanners, type Banners } from './banners';
 import { createFloaters, type Floaters } from './floaters';
 import { createRewardReactions, type ItemNames, type RewardReactions } from './rewards';
+import {
+  DEFEATED_COLOR,
+  DEFEATED_SIZE,
+  FX_ENABLED,
+  HERO_CRIT_COLOR,
+  HERO_DAMAGE_COLOR,
+  MOB_CRIT_COLOR,
+  MOB_DAMAGE_COLOR,
+} from './fx-config';
 import { HERO_RECT, MOB_RECT, type Rect } from './stage';
-
-/** Cor do número de dano quando o herói é atingido (com e sem crítico). */
-const HERO_DAMAGE_COLOR = '#ff6b6b';
-/** Cor do número de dano crítico no herói. */
-const HERO_CRIT_COLOR = '#ff9a6a';
-/** Cor do número de dano quando o mob é atingido. */
-const MOB_DAMAGE_COLOR = '#f8faff';
-/** Cor do número de dano crítico no mob. */
-const MOB_CRIT_COLOR = '#ffd24a';
-/** Cor do texto de "derrotado". */
-const DEFEATED_COLOR = '#aab6d8';
-/** Tamanho da fonte do texto de "derrotado". */
-const DEFEATED_SIZE = 18;
 
 /** Cor do número de dano conforme o alvo e o crítico. */
 function damageColor(target: 'hero' | 'mob', crit: boolean): string {
@@ -33,7 +29,7 @@ function damageColor(target: 'hero' | 'mob', crit: boolean): string {
 export interface EventReactions {
   /** Consome os eventos e cria os elementos de tela correspondentes. */
   handleEvents(events: readonly SimEvent[]): void;
-  /** Avança a animação dos elementos e remove os expirados. */
+  /** Avança a animação dos elementos e remove os expirados (tempo lógico). */
   update(deltaMs: number): void;
   /** Desenha os elementos vivos. */
   draw(ctx: CanvasRenderingContext2D): void;
@@ -42,26 +38,21 @@ export interface EventReactions {
 /**
  * Cria as reações visuais aos eventos.
  *
- * @param damageNumber formata o número de dano (o juice decide o destaque de
- * crítico).
+ * @param damageNumber formata o número de dano (o juice decide o destaque de crítico).
  * @param itemNames nomes dos itens, para o popup de drop mostrar o nome.
+ * @param enabled quando `false`, nenhum efeito é criado.
  */
 export function createEventReactions(
   damageNumber: (amount: number, crit: boolean) => DamageNumber,
   itemNames: ItemNames = new Map(),
+  enabled = FX_ENABLED,
 ): EventReactions {
   const floaters: Floaters = createFloaters();
   const banners: Banners = createBanners();
-  const rewards: RewardReactions = createRewardReactions(itemNames);
+  const rewards: RewardReactions = createRewardReactions(itemNames, enabled);
   let jitterStep = 0;
 
-  function addFloater(
-    text: string,
-    rect: Rect,
-    color: string,
-    size: number,
-    offsetX = 0,
-  ): void {
+  function addFloater(text: string, rect: Rect, color: string, size: number, offsetX = 0): void {
     jitterStep = (jitterStep + 3) % 7;
     floaters.push({
       text,
@@ -75,15 +66,19 @@ export function createEventReactions(
 
   return {
     handleEvents(events) {
+      if (!enabled) {
+        return;
+      }
+
       for (const event of events) {
         switch (event.type) {
           case 'attack':
+            // O ataque anima a investida/recuo (tratado no juice). Nenhum popup aqui.
             break;
           case 'damage': {
             const targetRect = event.target === 'mob' ? MOB_RECT : HERO_RECT;
-            const color = damageColor(event.target, event.crit);
             const damage = damageNumber(event.amount, event.crit);
-            addFloater(damage.text, targetRect, color, damage.size);
+            addFloater(damage.text, targetRect, damageColor(event.target, event.crit), damage.size);
             break;
           }
           case 'mobDeath':
@@ -96,6 +91,7 @@ export function createEventReactions(
             banners.push({ text: 'Herói caiu', age: 0 });
             break;
           case 'drop':
+            // Drop é exibido pelas reações de recompensa (com cor por grau).
             break;
         }
       }

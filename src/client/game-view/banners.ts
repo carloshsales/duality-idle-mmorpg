@@ -1,13 +1,13 @@
+﻿import { BANNER_COLOR, BANNER_MS } from './fx-config';
 import { STAGE_WIDTH } from './stage';
 
 /**
  * Faixas de aviso no centro da tela (subiu de nível, herói caiu).
  *
- * Cada faixa aparece, segura um instante e some.
+ * Cada faixa aparece, segura um instante e some. Tempo lógico (ms de simulação).
  */
 
-/** Tempo de vida de uma faixa. */
-export const BANNER_MS = 1_400;
+export { BANNER_MS };
 
 /** Uma faixa de aviso em tela. */
 export interface Banner {
@@ -51,7 +51,7 @@ export function createBanners(): Banners {
         ctx.lineWidth = 7;
         ctx.strokeStyle = 'rgba(0, 0, 0, 0.8)';
         ctx.strokeText(banner.text, STAGE_WIDTH / 2, 110);
-        ctx.fillStyle = '#ffd76a';
+        ctx.fillStyle = BANNER_COLOR;
         ctx.fillText(banner.text, STAGE_WIDTH / 2, 110);
         ctx.restore();
       }

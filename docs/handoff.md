@@ -1,12 +1,6 @@
-﻿# Handoff – DIMO-12 (balance por nível do herói)
-
-- `npm run balance` agora imprime mob × nível do herói (1, 3, 5, 7, 10): win% e tempo médio (17 linhas).
-- `data/combat.json` ganhou `heroGrowth` ({ hpPerLevel: 12, atkPerLevel: 2 }), os valores de `specs/01-combate.md`.
-- `src/sim/progression.ts`: função pura `heroStatsAtLevel(base, growth, level)` aplica o crescimento; `CombatConfig.heroGrowth` novo.
-- `scripts/balance/` novo: `table.ts` (rodadas), `format.ts` (saída); `scripts/balance.ts` só orquestra.
-- Usa a mesma simulação do jogo (`createSimulation` de src/sim) e a mesma config (`createCombatConfig`).
-- `tests/balance-levels.test.ts` (8 testes): saída ≤ 25 linhas, cobertura dos níveis, mesma semente = mesma tabela, semente diferente = tabela diferente.
-- Validação: `tsc --noEmit` ok, `eslint .` ok, `prettier --check` ok nos arquivos novos, `vitest run` 110 ok (15 arquivos), `vite build` ok.
-- Resultado: orc é 0% no nível 1 e 98% no nível 3; slime/goblin 100% em todos os níveis.
-- Manual: rodar `npm run balance` e conferir a tabela; o herói ainda não ganha HP/ATK no jogo (crescimento só usado pelo balance).
-- Commit sugerido: `feat: balance table by hero level (DIMO-12)`
+﻿- DIMO-13 (concluída, teste manual OK): efeitos visuais de combate centralizados em `src/client/game-view/fx-config.ts` (`FX_ENABLED` desliga tudo); cores/durações nomeadas, sem regra de combate no cliente.
+- Ataque: antecipação + investida/recuo por evento `attack`, duração proporcional a `intervalTicks` (tempo lógico de tick, igual em x1/x2/x4). Dano flutuante por `damage` com cor por alvo (herói/mob) e destaque em crítico.
+- Mob com nome+nível; barra do herói em destaque. Popup `+XP` por `mobDeath.xp`; popup de drop por `drop` com cor por raridade (`RARITY_COLORS`).
+- `src/client/app.ts`: animações avançam com `view.update(TICK_MS)` por tick simulado (não delta real/frame).
+- Testes: `npm run typecheck` OK; `npm test -- --run tests/juice.test.ts tests/legibility.test.ts tests/game-view-modules.test.ts` OK (3 files, 24 tests); `npm run lint` OK. Não rodei suíte completa/dev/commit.
+- Commit sugerido: `feat(client): improve combat readability with event-driven fx`

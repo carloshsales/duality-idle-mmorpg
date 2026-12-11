@@ -1,12 +1,14 @@
-/**
+﻿/**
  * Números de dano flutuantes.
  *
  * Cada número sobe e desvanece depois de {@link FLOATER_MS}. O módulo guarda
- * o estado e o desenho, para que o `game-view` só orquestre.
+ * o estado e o desenho, para que o `game-view` só orquestre. O tempo é lógico
+ * (ms de simulação), não de frame.
  */
 
-/** Tempo de vida de um número flutuante. */
-export const FLOATER_MS = 850;
+import { FLOATER_MS } from './fx-config';
+
+export { FLOATER_MS };
 
 /** Um número de dano em tela. */
 export interface Floater {

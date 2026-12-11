@@ -1,10 +1,10 @@
 ---
 id: DIMO-13
 title: Legibilidade do combate
-status: In Progress
+status: Done
 assignee: []
 created_date: '2026-12-10T13:22:14Z'
-updated_date: '2026-12-10T16:03:25Z'
+updated_date: '2026-12-11T03:21:00Z'
 labels: []
 dependencies:
   - DIMO-11
@@ -22,5 +22,5 @@ Fora de escopo: sprites finais, som, partículas.
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 cada efeito dispara a partir de evento da simulação; nenhuma regra de combate no cliente; efeitos desligáveis por constante; teste manual do usuário: dá para saber de relance quem atacou e quanto de dano
+- [x] #1 cada efeito dispara a partir de evento da simulação; nenhuma regra de combate no cliente; efeitos desligáveis por constante; teste manual do usuário: dá para saber de relance quem atacou e quanto de dano
 <!-- AC:END -->

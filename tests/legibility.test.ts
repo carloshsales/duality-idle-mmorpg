@@ -1,15 +1,14 @@
-import { describe, expect, it } from 'vitest';
+﻿import { describe, expect, it } from 'vitest';
 
 import { createCombatConfig, loadDrops, loadMobs } from '../src/data';
-import { createSimulation, type SimEvent } from '../src/sim';
+import { createSimulation } from '../src/sim';
 import {
   createRewardReactions,
   rarityColor,
-  REWARD_MS,
   RARITY_COLORS,
+  REWARD_MS,
   XP_COLOR,
 } from '../src/client/game-view/rewards';
-import { createEventReactions } from '../src/client/game-view/event-reactions';
 import { MAX_STRIKE_MS, strikeDuration } from '../src/client/juice';
 
 /**
@@ -21,47 +20,27 @@ import { MAX_STRIKE_MS, strikeDuration } from '../src/client/juice';
 
 const ITEM_NAMES = new Map(loadDrops().items.map((item) => [item.id, item.name]));
 
-/** Conta quantos popups de recompensa existem depois dos eventos. */
-function rewardCount(events: readonly SimEvent[]): number {
-  const reactions = createRewardReactions(ITEM_NAMES);
-  reactions.handleEvents(events);
-  return reactions.count;
-}
-
 describe('popups de recompensa', () => {
   it('mostra o XP ganho na morte da mob, com o valor da simulação', () => {
     const reactions = createRewardReactions(ITEM_NAMES);
-
-    reactions.handleEvents([
-      { type: 'mobDeath', tick: 10, mobId: 'slime', mobLevel: 1, xp: 25 },
-    ]);
-
+    reactions.handleEvents([{ type: 'mobDeath', tick: 10, mobId: 'slime', mobLevel: 1, xp: 25 }]);
     expect(reactions.count).toBe(1);
   });
 
   it('não mostra popup de XP quando a mob não dá XP', () => {
     const reactions = createRewardReactions(ITEM_NAMES);
-
-    reactions.handleEvents([
-      { type: 'mobDeath', tick: 10, mobId: 'slime', mobLevel: 1, xp: 0 },
-    ]);
-
+    reactions.handleEvents([{ type: 'mobDeath', tick: 10, mobId: 'slime', mobLevel: 1, xp: 0 }]);
     expect(reactions.count).toBe(0);
   });
 
   it('mostra o drop com o nome e a cor do grau do item', () => {
     const reactions = createRewardReactions(ITEM_NAMES);
-
-    reactions.handleEvents([
-      { type: 'drop', tick: 10, itemId: 'orc_tusk', rarity: 'raro' },
-    ]);
-
+    reactions.handleEvents([{ type: 'drop', tick: 10, itemId: 'orc_tusk', rarity: 'raro' }]);
     expect(reactions.count).toBe(1);
   });
 
   it('usa uma cor diferente por grau de item', () => {
     const colors = new Set(Object.values(RARITY_COLORS));
-
     expect(colors.size).toBe(Object.keys(RARITY_COLORS).length);
     expect(rarityColor('raro')).toBe(RARITY_COLORS.raro);
     expect(XP_COLOR).not.toBe(RARITY_COLORS.comum);
@@ -69,12 +48,8 @@ describe('popups de recompensa', () => {
 
   it('remove os popups depois do tempo de vida', () => {
     const reactions = createRewardReactions(ITEM_NAMES);
-
-    reactions.handleEvents([
-      { type: 'mobDeath', tick: 10, mobId: 'slime', mobLevel: 1, xp: 25 },
-    ]);
+    reactions.handleEvents([{ type: 'mobDeath', tick: 10, mobId: 'slime', mobLevel: 1, xp: 25 }]);
     reactions.update(REWARD_MS);
-
     expect(reactions.count).toBe(0);
   });
 });
@@ -86,21 +61,13 @@ describe('eventos da simulação alimentam os efeitos', () => {
 
     const deaths = events.filter((event) => event.type === 'mobDeath');
     const drops = events.filter((event) => event.type === 'drop');
-
     expect(deaths.length).toBeGreaterThan(0);
     expect(drops.length).toBeGreaterThan(0);
-
-    for (const death of deaths) {
-      expect(death.type).toBe('mobDeath');
-      if (death.type === 'mobDeath') {
-        expect(death.xp).toBeGreaterThan(0);
-        expect(death.mobLevel).toBeGreaterThan(0);
-      }
-    }
 
     const levels = new Set(loadMobs().map((mob) => mob.level));
     for (const death of deaths) {
       if (death.type === 'mobDeath') {
+        expect(death.xp).toBeGreaterThan(0);
         expect(levels.has(death.mobLevel)).toBe(true);
       }
     }
@@ -110,7 +77,6 @@ describe('eventos da simulação alimentam os efeitos', () => {
     const simulation = createSimulation(createCombatConfig());
     const events = simulation.run(600);
     const attacks = events.filter((event) => event.type === 'attack');
-
     expect(attacks.length).toBeGreaterThan(0);
 
     const intervals = new Set<number>();
@@ -133,7 +99,6 @@ describe('eventos da simulação alimentam os efeitos', () => {
     const simulation = createSimulation(createCombatConfig());
     const events = simulation.run(300);
     const damages = events.filter((event) => event.type === 'damage');
-
     for (const damage of damages) {
       if (damage.type === 'damage') {
         expect(damage.source).not.toBe(damage.target);
@@ -141,14 +106,18 @@ describe('eventos da simulação alimentam os efeitos', () => {
     }
   });
 
-  it('as reações visivas não inventam eventos ausentes', () => {
-    const reactions = createEventReactions(
-      (amount, crit) => ({ text: String(amount), size: crit ? 38 : 27 }),
-      ITEM_NAMES,
-    );
-
-    // Sem evento de morte, não há popup de XP nem de drop.
+  it('não inventa recompensa quando não há evento de morte/drop', () => {
+    const reactions = createRewardReactions(ITEM_NAMES);
     reactions.handleEvents([{ type: 'heroDeath', tick: 1 }]);
-    expect(rewardCount([{ type: 'heroDeath', tick: 1 }])).toBe(0);
+    expect(reactions.count).toBe(0);
+  });
+
+  it('desliga as reações com a mesma constante do juice', () => {
+    const disabled = createRewardReactions(ITEM_NAMES, false);
+    disabled.handleEvents([
+      { type: 'mobDeath', tick: 10, mobId: 'slime', mobLevel: 1, xp: 25 },
+      { type: 'drop', tick: 10, itemId: 'orc_tusk', rarity: 'raro' },
+    ]);
+    expect(disabled.count).toBe(0);
   });
 });

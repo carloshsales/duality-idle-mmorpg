@@ -1,10 +1,10 @@
 ---
 id: DIMO-14
 title: Velocidade de simulação em dev
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-12-10T13:22:19Z'
-updated_date: '2026-12-10T13:23:07Z'
+updated_date: '2026-12-11T02:03:54Z'
 labels: []
 dependencies:
   - DIMO-10
@@ -22,5 +22,5 @@ Fora de escopo: qualquer mudança de balanceamento.
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 mesma semente gera os mesmos eventos em qualquer velocidade; o controle não existe no build de produção
+- [x] #1 mesma semente gera os mesmos eventos em qualquer velocidade; o controle não existe no build de produção
 <!-- AC:END -->

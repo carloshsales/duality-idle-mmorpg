@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync, statSync } from 'node:fs';
+﻿import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -28,6 +28,7 @@ const GAME_VIEW_MODULES = [
   'combatants.ts',
   'event-reactions.ts',
   'floaters.ts',
+  'fx-config.ts',
   'rewards.ts',
   'shapes.ts',
   'stage.ts',
